@@ -54,89 +54,81 @@
   <div class="stat"><div class="n">5</div><div class="l">Papers</div></div>
   <div class="stat"><div class="n">distilgpt2</div><div class="l">LLM Model</div></div>
   <div class="stat"><div class="n">large language m</div><div class="l">Query</div></div>
-  <div class="stat"><div class="n">2026-11-29</div><div class="l">Updated UTC</div></div>
+  <div class="stat"><div class="n">2026-11-30</div><div class="l">Updated UTC</div></div>
 </div>
 <main>
 <div class="card">
   <div class="card-header">
-    <h2><a href="http://arxiv.org/abs/2611.34944v1" target="_blank" rel="noopener">AnyCam: Anything Can Represent Camera for Video Generation</a></h2>
-    <span class="meta">Published: 2026-11-25 | Authors: Weijie Lyu, Zhixin Shu, Yuntian Ke, Ming-Hsuan Yang | Tags: cs.CV</span>
+    <h2><a href="http://arxiv.org/abs/2611.37957v1" target="_blank" rel="noopener">MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses</a></h2>
+    <span class="meta">Published: 2026-11-27 | Authors: Sohee Yang, Selcuk Gun, Nora Kassner, Rafael Mosquera-Gómez, Minsuk Chang | Tags: cs.AI, cs.CL</span>
   </div>
   <div class="card-body">
-    <section class="full"><h3>Abstract</h3><p>Camera-controlled video generation re-renders a video along a target camera trajectory, yet moving the camera around an object, the most natural way to change the viewpoint of an object-centric scene, remains difficult. Existing methods condition either on camera parameters, which are scale-ambiguous in monocular video, or on explicit geometry such as warped point clouds or depth, which breaks down under large viewpoint changes. We present AnyCam, a method that represents the camera with an anchor object in the scene: we reconstruct it in 3D and render it along the target trajectory, a camera signal that is scale-aware, view-complete and easy to specify relative to the object. A video diffusion model transfers the content and dynamics of the source video to the new viewpoint. Its H-Concat </p></section>
-    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>The camera was able to capture a specific scene while in the video, and the camera could still capture the scene in a si...</p></section>
-    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>The new version of an Android phone, which I'd like to see a lot more in the future.</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>From a camera to a video, we can learn how to capture the various aspects of video and how to capture things.</p></section>
+    <section class="full"><h3>Abstract</h3><p>As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often make requests through end-user harnesses, such as Hermes and OpenClaw, which change how models act. Therefore, a tool-use benchmark for such tasks must use realistic service interfaces, support multi-turn user interaction, assess instruction-based behavioral steering, and compare models across harnesses. Trustworthy evaluation also requires distinguishing agent failures from errors introduced by the infrastructure, harness integrations, user simulators, or verifiers. We presen</p></section>
+    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>- Testing on the test suite:
+- Testing on the test suite:
+- Testing on the test suite:
+- Testing on the test suite:
+Test...</p></section>
+    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>An implementation of the MultiVerse code.</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>What's next, the researchers said.</p></section>
   </div>
 </div>
 
 <div class="card">
   <div class="card-header">
-    <h2><a href="http://arxiv.org/abs/2611.34943v1" target="_blank" rel="noopener">Tracking Any Point with Agentic Visual Reasoning</a></h2>
-    <span class="meta">Published: 2026-11-25 | Authors: Xuweiyi Chen, Jin Yao, Linzhan Mou, Lei Gong, Di Liu | Tags: cs.CV</span>
+    <h2><a href="http://arxiv.org/abs/2611.37956v1" target="_blank" rel="noopener">4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids</a></h2>
+    <span class="meta">Published: 2026-11-27 | Authors: Florian Hahlbohm, Linus Franke, Vladislav Golyanik, Martin Eisemann, Marcus Magnor | Tags: cs.CV, cs.GR</span>
   </div>
   <div class="card-body">
-    <section class="full"><h3>Abstract</h3><p>A general-purpose Vision-Language Model (VLM) has surpassed expert vision models in many domains such as object detection and video recognition. However, point correspondence is known to be challenging for VLMs since it goes beyond object-level recognition: it requires pixel-level localization of the same physical surface point across observations, even when appearance changes or the point disappears and later reappears. In this paper, we introduce AgenTAP, a VLM-based agent that directly predicts point coordinates and visibility and actively reasons over videos. Starting from its own estimate, the agent autonomously chooses what to inspect and uses the resulting evidence to verify point identity and refine its predictions. With GPT-6 Astra, it surpasses expert vision models in both point </p></section>
-    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>The following table shows the use of the TensorFlow framework for the following tasks:
-The TensorFlow framework can be u...</p></section>
-    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>Podcasts
-Podcasts
-Podcasts
-Podcasts
-Podcasts
-Podcasts
-Podcasts
-Podcasts
-Podcasts
-Podcasts
-Podcasts
-Podcasts.</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>Using an Event-Based Approach
-One of the most popular techniques in the field is the probability of a given outcome bein...</p></section>
+    <section class="full"><h3>Abstract</h3><p>Dynamic scene reconstruction methods based on 4D Gaussians suffer from popping, aliasing, and flickering because they inherit the rasterizer approximations of 3D Gaussian Splatting (3DGS). They project primitives instead of integrating them along the ray, blend them in a per-view global order, and sample them without regard to the pixel footprint or the frame rate. Exact Volumetric Ellipsoid Rendering (EVER) removes the first two approximations for static scenes, but it requires a ray tracer, and its hard-edged primitives represent fire and smoke poorly. We present 4EVER, which builds on the observation that exact rendering is affordable in a rasterizer if it is limited to where it matters. First, to render every frame exactly, we represent the scene with 4D ellipsoids, whose temporal slic</p></section>
+    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>The following methods were used for the calculation of the position of the image to a given image:
+Using the following m...</p></section>
+    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>http://www.</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>A lot of people are surprised by the idea of 3D modeling in the video-processing pipeline.</p></section>
   </div>
 </div>
 
 <div class="card">
   <div class="card-header">
-    <h2><a href="http://arxiv.org/abs/2611.34942v1" target="_blank" rel="noopener">Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning</a></h2>
-    <span class="meta">Published: 2026-11-25 | Authors: Yalin E. Sagduyu, Tugba Erpek | Tags: cs.NI, cs.AI, eess.SP</span>
+    <h2><a href="http://arxiv.org/abs/2611.37953v1" target="_blank" rel="noopener">Local Matters: Calibration Requirements in Online Conformal Forecasting</a></h2>
+    <span class="meta">Published: 2026-11-27 | Authors: Manush Sanchela, Pritam Anand | Tags: stat.ML, cs.AI, cs.LG</span>
   </div>
   <div class="card-body">
-    <section class="full"><h3>Abstract</h3><p>End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter and the receiver. This paper studies AI-native communications with AEs and quantifies the sensitivity to training-test mismatch in channel models. Models trained only on an AWGN channel achieve low bit error rates (BERs) under matched conditions but degrade severely on Rayleigh fading with practical front-end impairments. To reduce the time and energy required to adapt to new channel conditions, we propose a low-latency transfer-learning procedure that starts from an AWGN-pretrained system and fine-tunes only a small subset of transmitter and receiver layers while freezing the remainder. We furt</p></section>
-    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>.</p></section>
-    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>The first example of a new generation of advanced processing algorithms for the processing of data is the Open Source So...</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>Using a neural network to learn and respond to situations or circumstances in a remote environment.</p></section>
-  </div>
-</div>
-
-<div class="card">
-  <div class="card-header">
-    <h2><a href="http://arxiv.org/abs/2611.34941v1" target="_blank" rel="noopener">Improving and Expanding Video Editing Capabilities Without Videos</a></h2>
-    <span class="meta">Published: 2026-11-25 | Authors: Ji Xie, Yanhao Jia, Xiangpeng Yang, Martin Q. Ma, Sihan Xu | Tags: cs.CV</span>
-  </div>
-  <div class="card-body">
-    <section class="full"><h3>Abstract</h3><p>Image editing models can follow a wide range of instructions, but video editing models still lag behind, limited in part by the difficulty of collecting paired source and edited videos. Is it possible to transfer advanced image editing capabilities to video editors without new paired videos? We introduce Image-to-Video Transfer (I2VT), which improves pretrained video editors and expands them to new editing tasks using an image editor. It enables efficient post-training with no architectural changes and no new videos, using only individual images. Our key idea is to let the video editor role-play as an image editor: it edits an image as a one-frame video, with the image editor guiding the video editor's predictions at each denoising step. Although the video editor sees only single images du</p></section>
-    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>Video editing is the first step in video editing, meaning you need to create a video with a frame size of at least 2 or ...</p></section>
-    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>"The only way to achieve a complete video editing capability is to use a single processor and a single video processor.</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>Improving and Expanding Video Editing Capabilities Without Video Editing Capabilities Without Video Editing Capabilities...</p></section>
-  </div>
-</div>
-
-<div class="card">
-  <div class="card-header">
-    <h2><a href="http://arxiv.org/abs/2611.34939v1" target="_blank" rel="noopener">A Mesh for Every Moment</a></h2>
-    <span class="meta">Published: 2026-11-25 | Authors: Roy Or-El, Jeong Joon Park, Ira Kemelmacher-Shlizerman | Tags: cs.CV, cs.GR</span>
-  </div>
-  <div class="card-body">
-    <section class="full"><h3>Abstract</h3><p>We present MEMO (a Mesh for Every MOment), a method that reconstructs the geometry of complete dynamic scenes, captured by multiple synchronized cameras, and extracts a mesh at every frame. Existing dynamic Gaussian splatting methods either model appearance alone or target isolated objects segmented by foreground masks, and all of them recover meshes by TSDF fusion or Poisson reconstruction, whose fixed grids limit the detail they can capture. At the core of MEMO is a per-Gaussian motion model inspired by Gaussian processes, which represents each Gaussian's position and rotation over time as a combination of temporal Gaussian kernels. The model keeps every Gaussian a valid surface element throughout the sequence and carries an implicit representation of the dynamic geometry, so a mesh can </p></section>
-    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>Figure 1: A mesh for every minute.</p></section>
+    <section class="full"><h3>Abstract</h3><p>This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing models through the lens of these requirements. We show that, while Adaptive Conformal Inference (ACI) meets the global calibration requirement, it satisfies the LCR only to a limited extent, particularly under sudden distribution shifts. However, operational decisions are made over short time local operational windows, during which Prediction Intervals (PIs) may fail repeatedly even when the long-run coverage is on target. It necessitates the adoption of local evaluation metrics that quantify how of</p></section>
+    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>Data sets are created using a custom formatted formatted formatted formatted formatted formatted formatted formatted for...</p></section>
     <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>.</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>The research paper was presented at the National Science Foundation and the National Science Foundation's National Scien...</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>Methods to Establish a Local Impact on College and College Data and Analysis.</p></section>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <h2><a href="http://arxiv.org/abs/2611.37952v1" target="_blank" rel="noopener">Native Position Reindexing for Sparse Attention</a></h2>
+    <span class="meta">Published: 2026-11-27 | Authors: Lei Zhu, Zexuan Qiu, Zhiwei Li, Zhongwei Wan, Tong Che | Tags: cs.AI, cs.CL</span>
+  </div>
+  <div class="card-body">
+    <section class="full"><h3>Abstract</h3><p>Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that positional distances should instead be co-designed with sparse attention, letting long-range interactions share positional representations with short-range ones. To realize this co-design, we make position reindexing native to sparse-attention training: each query's selected tokens receive consecutive positions in their original order during both training and inference, limiting relative distances to the attention budget rather than the full sequence length. Unlike inference-time reindexing in </p></section>
+    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>A random number generator to calculate the position relative to the last word.</p></section>
+    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>The following table will provide a look at the number of Sparse Attention Networks on the Internet.</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>The ability to spot the correct motion.</p></section>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <h2><a href="http://arxiv.org/abs/2611.37949v1" target="_blank" rel="noopener">Forward-modeled cosmo-astrophysical inference from binary black hole number counts with the Einstein Telescope</a></h2>
+    <span class="meta">Published: 2026-11-27 | Authors: Giovanni Antinozzi, Michele Bosi, Andrea Lapi, Simone Mastrogiovanni, Arianna Scarpa | Tags: astro-ph.CO, astro-ph.GA, astro-ph.HE</span>
+  </div>
+  <div class="card-body">
+    <section class="full"><h3>Abstract</h3><p>Gravitational-wave population studies are now a central tool for astrophysics and cosmology, but treat the merger-rate normalization as a nuisance parameter, as they primarily target the binary parameters. However, the merger rate carries additional information. We thus ask what binary black hole (BBH) number counts alone can constrain in the Einstein Telescope (ET) era. We forward-model the BBH merger rate by convolving a data-driven, metallicity-resolved cosmic star formation history with SEVN population-synthesis simulations of isolated binaries, and run a mock inference on the Hubble constant $H_0$ and the common-envelope efficiency $α_{\rm CE}$ for the 10 km triangular ET. We predict about $10^5$ detections per year, roughly 60% of all BBH mergers. Number counts alone cannot constrain</p></section>
+    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>The equations used were presented in a paper published by The Astrophysical Journal.</p></section>
+    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>1) a binary black hole in the Standard Model.</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>Observations of black holes in the universe are needed to detect the underlying structure of the universe.</p></section>
   </div>
 </div>
 </main>
 <footer>
   <a href="https://github.com/PranayMahendrakar/arxiv-llm-analyzer">PranayMahendrakar/arxiv-llm-analyzer</a>
-  | Powered by DistilGPT2 (HuggingFace Transformers) | No API keys | 2026-11-29 15:05 UTC
+  | Powered by DistilGPT2 (HuggingFace Transformers) | No API keys | 2026-11-30 18:23 UTC
 </footer>
 </body></html>
