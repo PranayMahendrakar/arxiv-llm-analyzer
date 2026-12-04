@@ -1,116 +1,118 @@
 [
   {
     "paper": {
-      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-      "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and ",
+      "title": "Agentic Geometric Perception",
+      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formu",
       "authors": [
-        "Chengyang Li",
-        "Bai Xu",
-        "Chi Su",
-        "Anqi Li",
-        "Haowen Sun"
+        "Seokju Cho",
+        "Chan Hee Song",
+        "Abhishek Badki",
+        "Hang Su",
+        "Bowen Wen"
       ],
-      "link": "http://arxiv.org/abs/2612.04362v1",
-      "published": "2026-12-02",
+      "link": "http://arxiv.org/abs/2612.06322v1",
+      "published": "2026-12-03",
       "categories": [
-        "cs.RO"
-      ]
-    },
-    "analysis": {
-      "key_methods": "Data collection, analysis, regression analysis, and validation.",
-      "datasets": "Possible ways to build a program for data visualization and visualization\nC++-based visualizations and visualization\nPos...",
-      "future_work": "Theoretical, Systematic, and Machine Learning."
-    }
-  },
-  {
-    "paper": {
-      "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
-      "summary": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video. We introduce WAMderer, a spatially grounded world-action generation framework that jointly models camera motion and visual observations using image-aligned camera-ray tokens and shared spatiotemporal positional encoding. To capture 3D scene structure, we further introduce an auxiliary depth branch predicting depth from shared features. We incorporate goal-relative supervision to encourage movement toward the destination, and develop a geometry-guided residual consistency loss to promote coherent visual predictions across viewpoints. We construct a CARLA traversal d",
-      "authors": [
-        "Siyoon Jin",
-        "Dahyun Chung",
-        "Deokhwa Kim",
-        "Kwonyoung Kim",
-        "Seungryong Kim"
-      ],
-      "link": "http://arxiv.org/abs/2612.04359v1",
-      "published": "2026-12-02",
-      "categories": [
-        "cs.CV"
-      ]
-    },
-    "analysis": {
-      "key_methods": "MSTP: PWM TEMP, MSTP, MSTP, MSTP, MSTP, MSTP, MSTP, MSTP, MSTP, MSTP, MSTP,.",
-      "datasets": "One of the main uses of the WAMderer is to simulate the presence of a non-linear world.",
-      "future_work": "The Future of Stabilizing Global Warming from the Future of Stabilizing Global Warming."
-    }
-  },
-  {
-    "paper": {
-      "title": "SomaWAM: Learning How the Body Meets the World",
-      "summary": "Humanoid loco-manipulation requires understanding whole-body motion and physical interactions with the environment. Recent World Action Models (WAMs) have shown promise in this domain by jointly predicting future video and action, yet their egocentric representations only partially capture whole-body dynamics and leave body-environment relationships implicit. We introduce SomaWAM, a body-grounded WAM that extends joint video-action prediction with awareness of the robot's own actuation, enabling it to explicitly model its physical interactions with the environment to guide action generation. Specifically, we first augment video prediction with multi-view 2D skeletal maps that capture whole-body motion and encode joint torques through color. These compact, video-compatible representations e",
-      "authors": [
-        "Yinxi Wang",
-        "Yiming Zhang",
-        "Jiaming Liu",
-        "Hao Chen",
-        "Zeping Xi"
-      ],
-      "link": "http://arxiv.org/abs/2612.04358v1",
-      "published": "2026-12-02",
-      "categories": [
-        "cs.RO"
-      ]
-    },
-    "analysis": {
-      "key_methods": "The study was conducted by Dr.",
-      "datasets": "Advertisements.",
-      "future_work": "How to Use the Body for Self-Improvement."
-    }
-  },
-  {
-    "paper": {
-      "title": "AnyH: One Action-Chunking Policy for Any Execution Horizon",
-      "summary": "Modern robot manipulation policies predict action chunks and execute a prefix before replanning. The execution horizon governs a fundamental deployment trade-off: short horizons exhaust their action queue when inference is delayed, whereas long horizons commit to outdated observations as the scene evolves. Existing chunking policies nevertheless fix the execution horizon during training, leaving one model unable to adapt as latency and scene speed change online. We present AnyH, a horizon-conditioned policy that turns the execution horizon into an explicit runtime command across the integer range $[2, H_{\\max}]$, including off-menu lengths never seen during training. We combine horizon-conditioned prefix learning across a sparse training menu with single-pass flow-map generation that prese",
-      "authors": [
-        "Guian Fang",
-        "Hai Ci",
-        "Mike Zheng Shou"
-      ],
-      "link": "http://arxiv.org/abs/2612.04360v1",
-      "published": "2026-12-02",
-      "categories": [
-        "cs.RO"
+        "cs.CV",
+        "cs.AI"
       ]
     },
     "analysis": {
       "key_methods": ".",
-      "datasets": "If you have any questions please let me know.",
-      "future_work": "Some of the goals of any open source project are to provide a framework for defining and implementing any of the followi..."
+      "datasets": ".",
+      "future_work": "[1]\n[2]\n[3]\n[4]\n[5]."
     }
   },
   {
     "paper": {
-      "title": "Grounded Policy Learning for Computer Use Agents",
-      "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its intended effect. The agent can therefore predict the next action from the instruction and its previous actions without reading the current screen. To address this, we introduce Grounded Policy Learning (GPL), a simple, yet effective reinforcement learning framework that rewards a CUA for actions that match the current screen rather than for actions that are merely plausible for the given task. Spec",
+      "title": "Linear? Representation? Hypothesis?",
+      "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seven categories and defines assessment criteria for each. Applying these criteria clarifies when studies invoking the LRH provide evidence for the same claim and when they address different questions. The evidence broadly supports linear decodability, with more variable findings for geometry, transfer, and behavioral control. We illustrate these distinctions through experiments on number representations, finding accurate decoding alongside limited transfer across prompts and unsuccessful interventions based on probe p",
       "authors": [
-        "Hyunseo Yang",
-        "Byungwoo Jeon",
-        "Jinheon Baek",
-        "Jinwoo Shin"
+        "Benjamin Heinzerling",
+        "Kentaro Inui"
       ],
-      "link": "http://arxiv.org/abs/2612.04357v1",
-      "published": "2026-12-02",
+      "link": "http://arxiv.org/abs/2612.06321v1",
+      "published": "2026-12-03",
       "categories": [
-        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "analysis": {
+      "key_methods": "We were able to demonstrate that the linear model of SPM was able to measure the number of linear transformations in the...",
+      "datasets": "The first part of the paper is to try to represent the properties of data.",
+      "future_work": "Theoretical, and theoretical: Theorems of the Structure of the Universe."
+    }
+  },
+  {
+    "paper": {
+      "title": "Learning to Learn Experiential Knowledge",
+      "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are insufficient alone: models often fail to abstract rules or procedures that are salient for reuse, and instead record task-specific details that do not generalize to future tasks. We therefore propose to learn the memory update policy from outcomes on later tasks, using a minimal harness that leaves the model free to decide what to retain. Our method, NoteTaker, trains a notebook model that rewrites a persistent notebook after each task, in two stages: SFT on teacher-",
+      "authors": [
+        "Tong Chen",
+        "Teng Xiao",
+        "Mohan Cao",
+        "Chuanyang Jin",
+        "Faeze Brahman"
+      ],
+      "link": "http://arxiv.org/abs/2612.06319v1",
+      "published": "2026-12-03",
+      "categories": [
         "cs.CL",
-        "cs.CV"
+        "cs.LG"
       ]
     },
     "analysis": {
       "key_methods": "1.",
-      "datasets": ".",
-      "future_work": "A new strategy for research to promote a more robust and more agile, more secure, and safer online learning process."
+      "datasets": "[1] by Dan Jones and David D.",
+      "future_work": "From the present, we need to use the new techniques to develop the new tools for teaching students about the concepts of..."
+    }
+  },
+  {
+    "paper": {
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this problem, we propose LiteCa, a training-free and plug-and-play memory-efficient feature caching framework. We observe that the Adaptive Layer Normalization (AdaLN) modulation parameters exhibit a low-rank structure, enabling LiteCa to build a more compact cache representation with an adjustable rank for different memory budgets. We further introduce Test-Time Correction to improve generation quality ",
+      "authors": [
+        "Mian-Heng Shan",
+        "Cheng-De Fan",
+        "Cheng-Yu Yang",
+        "Cheng-Kuan Lin",
+        "Yu-Chee Tseng"
+      ],
+      "link": "http://arxiv.org/abs/2612.06318v1",
+      "published": "2026-12-03",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    "analysis": {
+      "key_methods": "Cached memory-Efficient Feature Caching for Diffusion Acceleration.",
+      "datasets": "The new feature is a better way to use the full feature set to handle the data type and caching of the cache.",
+      "future_work": "Caching for Diffusion Acceleration\nhttp://www."
+    }
+  },
+  {
+    "paper": {
+      "title": "Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator",
+      "summary": "Electron-phonon interactions govern phenomena in quantum matter, ranging from polaron formation to competing Mott and charge-density-wave (CDW) phases. Directly measuring the electron-phonon entanglement would reveal the quantum origin of these effects, yet it has remained an experimental challenge. Here we realize the Hubbard-Holstein model on a superconducting quantum processor. Our circuit enables simultaneous readout of electrons and phonons combined with controllable mid-circuit monitoring of the phonons. We observe the strong mobility suppression of electrons triggered by the entanglement with the phonon cloud. This phonon-induced quantum Zeno effect explains the mass renormalization of the polaron quasiparticle. Mid-circuit measurements of the phonon number act as an effective quant",
+      "authors": [
+        "Chan Bin Bark",
+        "Yoonil Koo",
+        "Kwang Jun Ahn",
+        "Youngsun Han",
+        "Sangmo Cheon"
+      ],
+      "link": "http://arxiv.org/abs/2612.06317v1",
+      "published": "2026-12-03",
+      "categories": [
+        "quant-ph",
+        "cond-mat.str-el"
+      ]
+    },
+    "analysis": {
+      "key_methods": "The research was conducted by Peter W.",
+      "datasets": "The idea that the quantum mechanics theory of quantum entanglement is based on a classical quantum theory of quantum ent...",
+      "future_work": "Theoretical work:\nTheoretical work:\nTheoretical work:\nTheoretical work:\nQuantum quantum Zeno effect and many-body entang..."
     }
   }
 ]
