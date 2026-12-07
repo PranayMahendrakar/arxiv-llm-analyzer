@@ -54,88 +54,81 @@
   <div class="stat"><div class="n">5</div><div class="l">Papers</div></div>
   <div class="stat"><div class="n">distilgpt2</div><div class="l">LLM Model</div></div>
   <div class="stat"><div class="n">large language m</div><div class="l">Query</div></div>
-  <div class="stat"><div class="n">2026-12-06</div><div class="l">Updated UTC</div></div>
+  <div class="stat"><div class="n">2026-12-07</div><div class="l">Updated UTC</div></div>
 </div>
 <main>
 <div class="card">
   <div class="card-header">
-    <h2><a href="http://arxiv.org/abs/2612.06322v1" target="_blank" rel="noopener">Agentic Geometric Perception</a></h2>
-    <span class="meta">Published: 2026-12-03 | Authors: Seokju Cho, Chan Hee Song, Abhishek Badki, Hang Su, Bowen Wen | Tags: cs.CV, cs.AI</span>
+    <h2><a href="http://arxiv.org/abs/2612.07985v1" target="_blank" rel="noopener">StereoViT: Stereo Vision Transformer for Robust Robot Manipulation</a></h2>
+    <span class="meta">Published: 2026-12-04 | Authors: Dingxi Zhang, Alexey Gavryushin, Bernt Schiele, Marc Pollefeys, Haofei Xu | Tags: cs.CV</span>
   </div>
   <div class="card-body">
-    <section class="full"><h3>Abstract</h3><p>AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formu</p></section>
+    <section class="full"><h3>Abstract</h3><p>Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leaving intermediate features less suited for direct reuse. Inspired by recent evidence that these inductive biases are not strictly necessary for accuracy, we present StereoViT, a streamlined stereo vision transformer that provides both accurate disparity and transferable stereo features for robotic manipulation. StereoViT first uses a depth-pretrained ViT to encode each view, and then a transformer de</p></section>
+    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>In this paper, we will demonstrate the potential of using the Stereo Vision Transformer to transform the human brain int...</p></section>
+    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>I was not able to figure out what the difference here was, but the problem I had with the current version of the algorit...</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>For example, I‪ve been working on a new version of the Stereo Vision Transformer that is currently in the prototype stag...</p></section>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <h2><a href="http://arxiv.org/abs/2612.07984v1" target="_blank" rel="noopener">Predicting Final Model Behavior with Function Coordinates is Feasible</a></h2>
+    <span class="meta">Published: 2026-12-04 | Authors: George Stoica, Yashas Samaga, Ali Farhadi, Ranjay Krishna, Judy Hoffman | Tags: cs.LG, cs.CV</span>
+  </div>
+  <div class="card-body">
+    <section class="full"><h3>Abstract</h3><p>Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of function-space endpoint forecasting: estimating a model's final predictive behavior from its partial training trajectory. We represent models through function coordinates, the predicted class distributions over a fixed evaluation set, and use a simple non-parametric estimator from analog forecasting that transfers changes in function space from similar completed runs to forecast the endpoint of an unseen run. We study 1,061 CLIP vision-encoder pretraining runs com</p></section>
+    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>The model used was generated using the following procedure:
+This was an example of the model being used to predict the o...</p></section>
+    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>1.</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>Reversing the distribution of the model using the most recent analysis of the model using a specific distribution model.</p></section>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <h2><a href="http://arxiv.org/abs/2612.07983v1" target="_blank" rel="noopener">ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction</a></h2>
+    <span class="meta">Published: 2026-12-04 | Authors: Jaehyeok Kim, Dan Xu | Tags: cs.CV, cs.GR</span>
+  </div>
+  <div class="card-body">
+    <section class="full"><h3>Abstract</h3><p>Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent the relative structure of partially occluded objects. We introduce ReGIC, a training-free framework that combines complementary priors from pretrained 3D object generation and monocular geometry estimation models. Reciprocal Geometry Guidance (RGG) uses object-relative depth to optimize the image features of a frozen scene refiner, and the refined geometry guides object regeneration in its scene context. Token Routing for Image-Layer Coupling (TRIC) reduces geometric disagreem</p></section>
     <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>.</p></section>
-    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>Cite:
-Cite:
-Cite:
-Cite:
-Cite:
-Cite:
-Cite:
-Cite:
-Cite:
-Cite:
-Cite:
-Cite:
-C.</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>In this study, we analyzed the interaction between magnetic resonance imaging (MRI) and eye-tracking (EEG) using an opti...</p></section>
+    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>For the first time, we will look at the data for the spatial-scale of the image.</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>The use of high-resolution camera images for the photochemical, thermal and acoustic effects of light reflected by light...</p></section>
   </div>
 </div>
 
 <div class="card">
   <div class="card-header">
-    <h2><a href="http://arxiv.org/abs/2612.06321v1" target="_blank" rel="noopener">Linear? Representation? Hypothesis?</a></h2>
-    <span class="meta">Published: 2026-12-03 | Authors: Benjamin Heinzerling, Kentaro Inui | Tags: cs.CL</span>
+    <h2><a href="http://arxiv.org/abs/2612.07982v1" target="_blank" rel="noopener">Testing the Limits of Neutrino-Assisted Early Dark Energy</a></h2>
+    <span class="meta">Published: 2026-12-04 | Authors: Mary Gerhardinger, Tanvi Karwal, Justin Khoury, Meng-Xiang Lin, Jeremy Sakstein | Tags: astro-ph.CO, hep-ph</span>
   </div>
   <div class="card-body">
-    <section class="full"><h3>Abstract</h3><p>Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what "linear" and "representation" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seven categories and defines assessment criteria for each. Applying these criteria clarifies when studies invoking the LRH provide evidence for the same claim and when they address different questions. The evidence broadly supports linear decodability, with more variable findings for geometry, transfer, and behavioral control. We illustrate these distinctions through experiments on number representations, finding accurate decoding alongside limited transfer across prompts and unsuccessful interventions based on probe p</p></section>
-    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>.</p></section>
-    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>The above are all related to a subset of the relevant graphs, and they are very similar across a given dataset.</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>Re: How do you describe the various types of structures, and how they function through multiple processes in a given env...</p></section>
+    <section class="full"><h3>Abstract</h3><p>The Hubble tension may point to new physics around matter-radiation equality. Early Dark Energy (EDE) is a family of models which can relieve this tension through a scalar field that contributes $\sim$10\% of the total energy density around $z \sim 3000$ and rapidly becomes negligible thereafter. Doing so, however, requires tuning the field's initial conditions so that it becomes dynamical at this epoch and demands an unnaturally small scalar mass. We study a variant in which the scalar couples to the Standard Model neutrinos: as neutrinos become non-relativistic near equality, their energy density sources the field, supplying a physical trigger for the EDE epoch and potentially alleviating the coincidence problem. We investigate several realizations of this mechanism. For convex potential</p></section>
+    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>The study of the N-delta ionization (N-delta) experiment was conducted in an open-access journal, JAMA Medical Abstracts.</p></section>
+    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>"The potential of early dark energy is more than 50 times greater than those of the Earth.</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>Using the same methods as the Neutrino-Assisted Early Dark Energy (NEUTrino-Assisted Early Dark Energy), we have tested ...</p></section>
   </div>
 </div>
 
 <div class="card">
   <div class="card-header">
-    <h2><a href="http://arxiv.org/abs/2612.06319v1" target="_blank" rel="noopener">Learning to Learn Experiential Knowledge</a></h2>
-    <span class="meta">Published: 2026-12-03 | Authors: Tong Chen, Teng Xiao, Mohan Cao, Chuanyang Jin, Faeze Brahman | Tags: cs.CL, cs.LG</span>
+    <h2><a href="http://arxiv.org/abs/2612.07981v1" target="_blank" rel="noopener">PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding</a></h2>
+    <span class="meta">Published: 2026-12-04 | Authors: Qiushi Lyu, Qianlan Yang, Ziqi Pang, Dongxu Li, Wentao Wu | Tags: cs.CV</span>
   </div>
   <div class="card-body">
-    <section class="full"><h3>Abstract</h3><p>Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are insufficient alone: models often fail to abstract rules or procedures that are salient for reuse, and instead record task-specific details that do not generalize to future tasks. We therefore propose to learn the memory update policy from outcomes on later tasks, using a minimal harness that leaves the model free to decide what to retain. Our method, NoteTaker, trains a notebook model that rewrites a persistent notebook after each task, in two stages: SFT on teacher-</p></section>
-    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>.</p></section>
-    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>A recent study in CITES (CITES) showed that the primary source of interest for the most recent CITES was the study of th...</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>Using a method of learning to learn, learn and learn from others, in a project from a university, will help you learn mo...</p></section>
-  </div>
-</div>
+    <section class="full"><h3>Abstract</h3><p>Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming long-video question understanding (QA) under a unified temporal formulation in which multiple questions are revealed over time and may concern the past, present, or future relative to their query times. The model receives no task-type labels and must operate under strict sequential access and bounded shared memory, deciding whether each active question is already answerable or should remain open for future evidence. To evaluate this formulation, we propose Ref2Stream (Reference-to-Stream), a general benchmark-conversion protocol that turns temporally grounded offline video QA benchmarks into stre</p></section>
+    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>Methods:
 
-<div class="card">
-  <div class="card-header">
-    <h2><a href="http://arxiv.org/abs/2612.06318v1" target="_blank" rel="noopener">LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration</a></h2>
-    <span class="meta">Published: 2026-12-03 | Authors: Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang, Cheng-Kuan Lin, Yu-Chee Tseng | Tags: cs.CV, cs.AI</span>
-  </div>
-  <div class="card-body">
-    <section class="full"><h3>Abstract</h3><p>Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this problem, we propose LiteCa, a training-free and plug-and-play memory-efficient feature caching framework. We observe that the Adaptive Layer Normalization (AdaLN) modulation parameters exhibit a low-rank structure, enabling LiteCa to build a more compact cache representation with an adjustable rank for different memory budgets. We further introduce Test-Time Correction to improve generation quality </p></section>
-    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>The following table summarizes the steps required by the method.</p></section>
-    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>I will not discuss the most important part of the new feature, but it is important to note that this feature is built to...</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>‹ View the paper on the paper on the paper (http://www.</p></section>
-  </div>
-</div>
+Bias
 
-<div class="card">
-  <div class="card-header">
-    <h2><a href="http://arxiv.org/abs/2612.06317v1" target="_blank" rel="noopener">Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator</a></h2>
-    <span class="meta">Published: 2026-12-03 | Authors: Chan Bin Bark, Yoonil Koo, Kwang Jun Ahn, Youngsun Han, Sangmo Cheon | Tags: quant-ph, cond-mat.str-el</span>
-  </div>
-  <div class="card-body">
-    <section class="full"><h3>Abstract</h3><p>Electron-phonon interactions govern phenomena in quantum matter, ranging from polaron formation to competing Mott and charge-density-wave (CDW) phases. Directly measuring the electron-phonon entanglement would reveal the quantum origin of these effects, yet it has remained an experimental challenge. Here we realize the Hubbard-Holstein model on a superconducting quantum processor. Our circuit enables simultaneous readout of electrons and phonons combined with controllable mid-circuit monitoring of the phonons. We observe the strong mobility suppression of electrons triggered by the entanglement with the phonon cloud. This phonon-induced quantum Zeno effect explains the mass renormalization of the polaron quasiparticle. Mid-circuit measurements of the phonon number act as an effective quant</p></section>
-    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>A novel, experimental, or experimental approach to understanding quantum entanglement dynamics.</p></section>
-    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>A simple quantum photon is the quantum photon of the same light.</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>This paper is the first paper to explore the properties of classical and quantum quantum entanglement and the nature of ...</p></section>
+First, we used a combination of the above techniques and some form of a streaming API.</p></section>
+    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>The first and most important tool in the web is the Dataset.</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>Using an Open Source Mapping Approach to Deep Learning.</p></section>
   </div>
 </div>
 </main>
 <footer>
   <a href="https://github.com/PranayMahendrakar/arxiv-llm-analyzer">PranayMahendrakar/arxiv-llm-analyzer</a>
-  | Powered by DistilGPT2 (HuggingFace Transformers) | No API keys | 2026-12-06 15:16 UTC
+  | Powered by DistilGPT2 (HuggingFace Transformers) | No API keys | 2026-12-07 18:29 UTC
 </footer>
 </body></html>
