@@ -54,81 +54,85 @@
   <div class="stat"><div class="n">5</div><div class="l">Papers</div></div>
   <div class="stat"><div class="n">distilgpt2</div><div class="l">LLM Model</div></div>
   <div class="stat"><div class="n">large language m</div><div class="l">Query</div></div>
-  <div class="stat"><div class="n">2026-12-07</div><div class="l">Updated UTC</div></div>
+  <div class="stat"><div class="n">2026-12-08</div><div class="l">Updated UTC</div></div>
 </div>
 <main>
 <div class="card">
   <div class="card-header">
-    <h2><a href="http://arxiv.org/abs/2612.07985v1" target="_blank" rel="noopener">StereoViT: Stereo Vision Transformer for Robust Robot Manipulation</a></h2>
-    <span class="meta">Published: 2026-12-04 | Authors: Dingxi Zhang, Alexey Gavryushin, Bernt Schiele, Marc Pollefeys, Haofei Xu | Tags: cs.CV</span>
+    <h2><a href="http://arxiv.org/abs/2612.11716v1" target="_blank" rel="noopener">EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders</a></h2>
+    <span class="meta">Published: 2026-12-07 | Authors: Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik, Kaede Shiohara | Tags: cs.CV, cs.AI, cs.LG</span>
   </div>
   <div class="card-body">
-    <section class="full"><h3>Abstract</h3><p>Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leaving intermediate features less suited for direct reuse. Inspired by recent evidence that these inductive biases are not strictly necessary for accuracy, we present StereoViT, a streamlined stereo vision transformer that provides both accurate disparity and transferable stereo features for robotic manipulation. StereoViT first uses a depth-pretrained ViT to encode each view, and then a transformer de</p></section>
-    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>In this paper, we will demonstrate the potential of using the Stereo Vision Transformer to transform the human brain int...</p></section>
-    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>I was not able to figure out what the difference here was, but the problem I had with the current version of the algorit...</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>For example, I‪ve been working on a new version of the Stereo Vision Transformer that is currently in the prototype stag...</p></section>
-  </div>
-</div>
-
-<div class="card">
-  <div class="card-header">
-    <h2><a href="http://arxiv.org/abs/2612.07984v1" target="_blank" rel="noopener">Predicting Final Model Behavior with Function Coordinates is Feasible</a></h2>
-    <span class="meta">Published: 2026-12-04 | Authors: George Stoica, Yashas Samaga, Ali Farhadi, Ranjay Krishna, Judy Hoffman | Tags: cs.LG, cs.CV</span>
-  </div>
-  <div class="card-body">
-    <section class="full"><h3>Abstract</h3><p>Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of function-space endpoint forecasting: estimating a model's final predictive behavior from its partial training trajectory. We represent models through function coordinates, the predicted class distributions over a fixed evaluation set, and use a simple non-parametric estimator from analog forecasting that transfers changes in function space from similar completed runs to forecast the endpoint of an unseen run. We study 1,061 CLIP vision-encoder pretraining runs com</p></section>
-    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>The model used was generated using the following procedure:
-This was an example of the model being used to predict the o...</p></section>
-    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>1.</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>Reversing the distribution of the model using the most recent analysis of the model using a specific distribution model.</p></section>
-  </div>
-</div>
-
-<div class="card">
-  <div class="card-header">
-    <h2><a href="http://arxiv.org/abs/2612.07983v1" target="_blank" rel="noopener">ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction</a></h2>
-    <span class="meta">Published: 2026-12-04 | Authors: Jaehyeok Kim, Dan Xu | Tags: cs.CV, cs.GR</span>
-  </div>
-  <div class="card-body">
-    <section class="full"><h3>Abstract</h3><p>Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent the relative structure of partially occluded objects. We introduce ReGIC, a training-free framework that combines complementary priors from pretrained 3D object generation and monocular geometry estimation models. Reciprocal Geometry Guidance (RGG) uses object-relative depth to optimize the image features of a frozen scene refiner, and the refined geometry guides object regeneration in its scene context. Token Routing for Image-Layer Coupling (TRIC) reduces geometric disagreem</p></section>
+    <section class="full"><h3>Abstract</h3><p>Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational Autoencoder (EVA) and samples continuous motion latents autoregressively from a learned, audio-conditioned prior. We find that a subset of our latents is largely specific to head, upper-face, or lip motion. Sampling these groups at their own temperatures, which we call latent-informed sampling, increases diversity without compromising lip accuracy. Experiments show that EVATalk reduces lip vertex </p></section>
     <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>.</p></section>
-    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>For the first time, we will look at the data for the spatial-scale of the image.</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>The use of high-resolution camera images for the photochemical, thermal and acoustic effects of light reflected by light...</p></section>
+    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>I've seen a number of people trying to build an algorithm that can be used to create realistic speech-based speech-based...</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>Using a 3D model of speech-to-speech, a 3D model of speech-to-speech, and a 3D model of speech-to-speech, and a 3D model...</p></section>
   </div>
 </div>
 
 <div class="card">
   <div class="card-header">
-    <h2><a href="http://arxiv.org/abs/2612.07982v1" target="_blank" rel="noopener">Testing the Limits of Neutrino-Assisted Early Dark Energy</a></h2>
-    <span class="meta">Published: 2026-12-04 | Authors: Mary Gerhardinger, Tanvi Karwal, Justin Khoury, Meng-Xiang Lin, Jeremy Sakstein | Tags: astro-ph.CO, hep-ph</span>
+    <h2><a href="http://arxiv.org/abs/2612.11714v1" target="_blank" rel="noopener">Low-overhead quantum memories with higher-weight stabilizers</a></h2>
+    <span class="meta">Published: 2026-12-07 | Authors: Zijian Liang, Guangqi Zhao, Yiqiu Han, Xiaotong Ni, Yu-An Chen | Tags: quant-ph</span>
   </div>
   <div class="card-body">
-    <section class="full"><h3>Abstract</h3><p>The Hubble tension may point to new physics around matter-radiation equality. Early Dark Energy (EDE) is a family of models which can relieve this tension through a scalar field that contributes $\sim$10\% of the total energy density around $z \sim 3000$ and rapidly becomes negligible thereafter. Doing so, however, requires tuning the field's initial conditions so that it becomes dynamical at this epoch and demands an unnaturally small scalar mass. We study a variant in which the scalar couples to the Standard Model neutrinos: as neutrinos become non-relativistic near equality, their energy density sources the field, supplying a physical trigger for the EDE epoch and potentially alleviating the coincidence problem. We investigate several realizations of this mechanism. For convex potential</p></section>
-    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>The study of the N-delta ionization (N-delta) experiment was conducted in an open-access journal, JAMA Medical Abstracts.</p></section>
-    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>"The potential of early dark energy is more than 50 times greater than those of the Earth.</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>Using the same methods as the Neutrino-Assisted Early Dark Energy (NEUTrino-Assisted Early Dark Energy), we have tested ...</p></section>
+    <section class="full"><h3>Abstract</h3><p>Bivariate bicycle codes can encode more logical qubits than the surface code. Allowing each stabilizer check to act on more qubits can improve both the encoding rate and the code distance, but measuring a larger check requires more gates and might create more faults. In this work, we investigate this tradeoff for bivariate bicycle codes with check weights from 6 to 14, combining an algebraic search for codes with exact distance verification that exploits their translation symmetry. At fixed weight $w$, several of our constructions encode more logical qubits $k$ and achieve larger code distances $d$ than previously known codes, while using no more data qubits $n$. For example, the weight-14 $[[360,64,30]]$ code has $kd^2/n=160$, compared with $kd^2/n = 1$ for a surface-code patch. Among the</p></section>
+    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>We used a large sample of quantum-phase memory in the MHC and SICM.</p></section>
+    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>A few of the higher-weight stabilizers were also found to be higher-weight stabilizers, with a higher-weight stabilizer.</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>http://www.</p></section>
   </div>
 </div>
 
 <div class="card">
   <div class="card-header">
-    <h2><a href="http://arxiv.org/abs/2612.07981v1" target="_blank" rel="noopener">PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding</a></h2>
-    <span class="meta">Published: 2026-12-04 | Authors: Qiushi Lyu, Qianlan Yang, Ziqi Pang, Dongxu Li, Wentao Wu | Tags: cs.CV</span>
+    <h2><a href="http://arxiv.org/abs/2612.11715v1" target="_blank" rel="noopener">LoopViM: Looped Visual Memory Transformer</a></h2>
+    <span class="meta">Published: 2026-12-07 | Authors: Xingyu Chen, Yue Chen, Huachen Gao, Baorui Ma, Andreas Geiger | Tags: cs.CV</span>
   </div>
   <div class="card-body">
-    <section class="full"><h3>Abstract</h3><p>Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming long-video question understanding (QA) under a unified temporal formulation in which multiple questions are revealed over time and may concern the past, present, or future relative to their query times. The model receives no task-type labels and must operate under strict sequential access and bounded shared memory, deciding whether each active question is already answerable or should remain open for future evidence. To evaluate this formulation, we propose Ref2Stream (Reference-to-Stream), a general benchmark-conversion protocol that turns temporally grounded offline video QA benchmarks into stre</p></section>
+    <section class="full"><h3>Abstract</h3><p>Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaining dense features for fine-grained prediction. Initialized from sampled input features, the memory persists across recurrent iterations and is updated jointly with the dense features. At each iteration, it gathers evidence from the dense context and redistributes the resulting information to guide subsequent feature updates. Training a single model across memory capacities and recurrent depths enables both quantities to be adjusted at inference time. Experiments on multi-view 3D reconstruction s</p></section>
+    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>LoopV2: loopV2: loopV2: loopV3: loopV4: loopV5: loopV6: loopV7: loopV8: loopV9: loopV10: loopV11:.</p></section>
+    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>1.</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>A good example of how to add some useful data to a loop:
+// LoopViM: LoopViM: LoopViM: LoopViM: LoopViM: LoopViM: LoopVi...</p></section>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <h2><a href="http://arxiv.org/abs/2612.11712v1" target="_blank" rel="noopener">Code Any Shape: Feedforward 3D Program Generation from a Single Image</a></h2>
+    <span class="meta">Published: 2026-12-07 | Authors: Zehan Zheng, Wei Cao, Chenlong Wang, Xingrui Wang, Esther Xu Fei | Tags: cs.CV</span>
+  </div>
+  <div class="card-body">
+    <section class="full"><h3>Abstract</h3><p>Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass. Specifically, we introduce GeoFunc, a unified general-purpose geometry language, and construct CAS-600K, a large-scale corpus of 617K image-3D-code triplets spanning 19</p></section>
+    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>To create a vector, we used a 3D printer using a 3D printer.</p></section>
+    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>Rationala: Datasets from a Single Image
+Transport: Data
+Data Types
+Rationala: C++
+Data Types
+Rationala: Data Types
+Ratio...</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>There is a general sense that using 3D printing, I’d say the result is quite interesting.</p></section>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <h2><a href="http://arxiv.org/abs/2612.11711v1" target="_blank" rel="noopener">Action Decision Models for Computer Use</a></h2>
+    <span class="meta">Published: 2026-12-07 | Authors: Zixian Ma, Piotr Teterwak, David An, Jiayuan Yan, Qijia He | Tags: cs.AI</span>
+  </div>
+  <div class="card-body">
+    <section class="full"><h3>Abstract</h3><p>Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing actions; a student learns these preferences from the current observation and interaction history alone. Across three web benchmarks, ADM-based decisions improve mean task success by over $5\%$ with local browsers and $7.2%\%$ under stealth browsers, including about $10%\%$ on WebVoyager. Qwen3.5-9B SFT with ADM reaches $60.1%\%$ success on OSWorld-Verified. A compact 4M-parameter head matches the 4B decoder's web success with about $40%\%$ fewer system FLOPs. Reusing the preferences for actor lear</p></section>
     <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>Methods:
-
-Bias
-
-First, we used a combination of the above techniques and some form of a streaming API.</p></section>
-    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>The first and most important tool in the web is the Dataset.</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>Using an Open Source Mapping Approach to Deep Learning.</p></section>
+Directions:
+The data gathered on the data set is in the form of a sample and used to make up the data set.</p></section>
+    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>We have been talking with researchers who have been trying to develop a computer model for computer use in the past.</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>To use a predictive model to predict the impact of automation on the human brain by identifying the specific actions of ...</p></section>
   </div>
 </div>
 </main>
 <footer>
   <a href="https://github.com/PranayMahendrakar/arxiv-llm-analyzer">PranayMahendrakar/arxiv-llm-analyzer</a>
-  | Powered by DistilGPT2 (HuggingFace Transformers) | No API keys | 2026-12-07 18:29 UTC
+  | Powered by DistilGPT2 (HuggingFace Transformers) | No API keys | 2026-12-08 17:41 UTC
 </footer>
 </body></html>
