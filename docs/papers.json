@@ -1,119 +1,121 @@
 [
   {
     "paper": {
-      "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
-      "summary": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions, but maintaining the resulting object states across views and over time remains difficult. We introduce Twin-in-the-Loop, which couples a video generator with a shared digital twin: the generator produces interactions, and the twin stores the resulting object poses. Given renders of the twin and the participants' body motions, the generator jointly produces the two participants' egocentric views. Recovering shared object states from partial views requires linking the generated observations to the same object geometry. Our geometry interpreter predicts object IDs, NOCS maps, and depth to estab",
+      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy, limiting scalability to larger teacher models and broader task domains. We instead propose to contrast a strong teacher with a negatively steered version of itself, using a natural-language description encouraging undesirable behaviors. This removes the need for task-specific RL training while providing a simple and interpretable way to control contrastive rewards. On mathematical reasoning tasks, we show that steering the negative teacher toward incorrect or non-rigorous reasoning s",
       "authors": [
-        "Byungjun Kim",
-        "Hyunsoo Cha",
-        "Shengze Wang",
-        "Alex Trevithick",
-        "Shalini De Mello"
+        "Yunjae Won",
+        "Hyeonbin Hwang",
+        "Minjoon Seo",
+        "Seong Joon Oh"
       ],
-      "link": "http://arxiv.org/abs/2612.13701v1",
-      "published": "2026-12-08",
+      "link": "http://arxiv.org/abs/2612.15491v1",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    "analysis": {
+      "key_methods": "The first approach of this paper was to use an algorithm that was able to predict how much of the teacher’s behavior mig...",
+      "datasets": "I've been a teacher of my entire career and I've always loved the way that I could do it.",
+      "future_work": "The use of this technique has been shown to improve the performance of the students, and this is the reason why we use i..."
+    }
+  },
+  {
+    "paper": {
+      "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+      "summary": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and frequency satisfy the monitoring request. To address these limitations, we propose StreamJIT (Just-in-Time), which decouples answer preparation from notification delivery to enable low-latency responses and accurate proactive notifications. Its duplex architecture advances perception and candidate answer generation in parallel on shared visual features, moving part of answer computation before triggering while maintaining continuous observation. A temporal notification module learns when to deli",
+      "authors": [
+        "Xuyi Yang",
+        "Xiaohan Wang",
+        "Wenhao Zhang",
+        "Chenlong Wang",
+        "Ziyu Xu"
+      ],
+      "link": "http://arxiv.org/abs/2612.15490v1",
+      "published": "2026-12-09",
       "categories": [
         "cs.CV"
       ]
     },
     "analysis": {
-      "key_methods": "The project was made possible by the cooperation of the U.",
-      "datasets": "One of the big things about that project is to include both the data and the data in the world of simultaneous data stru...",
-      "future_work": "Linked to the existing video worlds with a more detailed explanation of how to use the concept."
+      "key_methods": "The data was obtained by applying a logistic regression.",
+      "datasets": "The first step before this is to make it easy to implement the data, and we'll write a few in the future.",
+      "future_work": "Decomposing the Future of Video Interaction with Postscript/Recurrent Programming\nFuture research: Decomposing the Futur..."
     }
   },
   {
     "paper": {
-      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
-      "summary": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content. Second, we design a multi-task training paradigm that benefits video virtual try-on with other related tasks (image try-on, general video editing, etc.). Third, to optimize interaction responses, we propose event-guided streaming reinforcement learning that explores forked rollouts near interaction",
+      "title": "On the science of autonomous research and discovery I",
+      "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoretical models and realistic experiments (frontier LLMs hill-climbing real optimization tasks in a simple harness loop). Our theoretical model allows us to measure the dependence of performance on details of the task and agent, monitor the idea diversity of solutions, and tune the task structure from fully sequential to fully parallelizable. We (empirically and theoretically) find that continual learn",
       "authors": [
-        "Mengting Chen",
-        "Zuan Gao",
-        "Taihang Hu",
-        "Yefeng Shen",
-        "Xingjian Wang"
+        "Tianze Jiang",
+        "Dayal Singh Kalra",
+        "Dhruva Karkada",
+        "Ethan Lake",
+        "Noam Levi"
       ],
-      "link": "http://arxiv.org/abs/2612.13700v1",
-      "published": "2026-12-08",
+      "link": "http://arxiv.org/abs/2612.15488v1",
+      "published": "2026-12-09",
       "categories": [
-        "cs.CV"
+        "cs.AI",
+        "cond-mat.dis-nn",
+        "cs.LG",
+        "cs.MA"
       ]
     },
     "analysis": {
-      "key_methods": "Brief overview\nIntroduction\nThe main purpose of this paper is to provide a comprehensive overview of this topic with a s...",
-      "datasets": "E-mail the author: hdjk and the author:\nhttp://www.",
-      "future_work": "Digital Light and Light\nIf you're interested in learning more about what's possible with streaming from the web, check o..."
+      "key_methods": ".",
+      "datasets": "The first example of how we can use computer models to test our ideas is the OpenCV paper, about how we can use the Open...",
+      "future_work": "I."
     }
   },
   {
     "paper": {
-      "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
-      "summary": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and provide rigid process supervision, leaving coordinated visual operations across images largely untested. We introduce TWMI-Bench, a benchmark for Think-with-Multiple-Images (TWMI). It contains 1,349 human-verified tasks across eight capability categories, stratified by three difficulty levels and strong versus weak inter-image dependencies. We evaluate ten representative MLLMs under four protocols: Direct, Tool, Tool Search, and Code. The tool-based protocols expose 61 single- and multi-image visu",
+      "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+      "summary": "Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captured by the encoder, regardless of query density. We introduce CROSSBOW, an efficient, lightweight adapter that refines the representation of a frozen, pretrained reconstruction model and thereby enabling fine-grained high-resolution reconstruction. Our core innovation is to decouple high-resolution spatial detail from multi-frame reasoning, by injecting features from a frozen 2D foundation model into intermediate encoder blocks. This enables the frozen decoder to read out sharp, high-resolution ",
       "authors": [
-        "Xiaoyu Liu",
-        "Yongdong Luo",
-        "Yuhao Chen",
-        "YiFan Zhang",
-        "Minghua Wu"
+        "Jisang Han",
+        "Pedro Vélez",
+        "Mehdi S. M. Sajjadi",
+        "Seungryong Kim",
+        "Thiemo Alldieck"
       ],
-      "link": "http://arxiv.org/abs/2612.13699v1",
-      "published": "2026-12-08",
-      "categories": [
-        "cs.CV"
-      ]
-    },
-    "analysis": {
-      "key_methods": "A series of benchmarks for the number of images in a single image was chosen using a high-performance benchmark.",
-      "datasets": "One of the biggest trends going into this post is the ability to integrate multiple images into the web application.",
-      "future_work": "The next step is to build on the work we have done using our open source VisualAgent tools."
-    }
-  },
-  {
-    "paper": {
-      "title": "GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning",
-      "summary": "An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camera configuration. Viewing geometry therefore provides a common reference for reconstructing the scene and reasoning about its spatial relationships. We introduce GeoCompass, a camera-aware geometric vision-language model that makes this connection explicit by treating camera geometry as both an input modality and a prediction target. A dedicated camera encoder integrates supplied camera parameters into the multimodal representation, where camera tokens interact with geometric and semantic features through shared attention. Joint geometric and language learning couples camera estimation with depth and three-dimensional scene structure, retainin",
-      "authors": [
-        "Yunshan Li",
-        "Runyi Yang",
-        "Qiaoyu Zhu",
-        "Zihao Yan",
-        "Zhongang Qi"
-      ],
-      "link": "http://arxiv.org/abs/2612.13697v1",
-      "published": "2026-12-08",
+      "link": "http://arxiv.org/abs/2612.15486v1",
+      "published": "2026-12-09",
       "categories": [
         "cs.CV"
       ]
     },
     "analysis": {
       "key_methods": ".",
-      "datasets": "Pascal: Geo-VLM for Spatial Perception and Reasoning.",
-      "future_work": "GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning."
+      "datasets": "Here is a new paper that we have done with several datasets from the data collection tool.",
+      "future_work": "We’re looking at an even more powerful form of high-resolution computer-based computing."
     }
   },
   {
     "paper": {
-      "title": "Belief Propagation for Tensor Networks: A Free Energy Perspective",
-      "summary": "Belief propagation (BP), long a workhorse of statistical inference and error correction, has emerged as a powerful tool for contracting and optimizing tensor networks. In this Perspective we present tensor network BP and its extensions from a single viewpoint: the region-based approximation of the free energy $F = -\\log Z$ associated with a tensor network. BP makes the simplest such approximation, the Bethe free energy, stationary. Its stationary point then provides the environments, gauges and gate updates at the heart of many practical tensor network algorithms used for quantum simulation. Building the free energy from larger regions opens up two routes beyond the Bethe approximation. One makes the corresponding enlarged free energy stationary, giving generalized message passing procedur",
+      "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+      "summary": "Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence regions in feed-forward 3D foundation models. Such filtering, however, only removes distractors without recovering the static content they occlude, leaving holes in the reconstruction. We present DiFF3R, a feed-forward framework that approaches distractor-free reconstruction as a completion task, performed directly in the representation space of a 3D foundation model. Our key insight is that this space inherently supports both identifying the distractor-corrupted tokens and retrieving the occlud",
       "authors": [
-        "Joseph Tindall",
-        "Johnnie Gray",
-        "Siddhant Midha",
-        "Matthew T. Fishman",
-        "Michael P. Zaletel"
+        "Yeji Choi",
+        "Paul Hyunbin Cho",
+        "Claire Kim",
+        "Jaewon Min",
+        "Jin Hyeon Kim"
       ],
-      "link": "http://arxiv.org/abs/2612.13693v1",
-      "published": "2026-12-08",
+      "link": "http://arxiv.org/abs/2612.15485v1",
+      "published": "2026-12-09",
       "categories": [
-        "quant-ph",
-        "cond-mat.stat-mech",
-        "cond-mat.str-el"
+        "cs.CV"
       ]
     },
     "analysis": {
-      "key_methods": ".",
-      "datasets": "The first study of this type of data-based, deep learning neural network, was done in 2013.",
-      "future_work": "."
+      "key_methods": "The cross-view feature was created using the cross-view feature, which provides a means to create a cross-view of a 3D m...",
+      "datasets": ".",
+      "future_work": "In this paper, we will show how the 3D rendering of a 3D model of a 3D model of a 3D model of a 3D model of a 3D model o..."
     }
   }
 ]
