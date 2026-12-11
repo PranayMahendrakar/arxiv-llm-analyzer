@@ -1,121 +1,120 @@
 [
   {
     "paper": {
-      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
-      "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy, limiting scalability to larger teacher models and broader task domains. We instead propose to contrast a strong teacher with a negatively steered version of itself, using a natural-language description encouraging undesirable behaviors. This removes the need for task-specific RL training while providing a simple and interpretable way to control contrastive rewards. On mathematical reasoning tasks, we show that steering the negative teacher toward incorrect or non-rigorous reasoning s",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning. This setup fails to capture challenges such as cross-image evidence aggregation, visual disambiguation, and reasoning over distributed visual context. To quantify these limitations, we introduce MI-MMSearch, a benchmark of 339 questions spanning 1-image, 2-image, and 3-image settings. Our tasks require ",
       "authors": [
-        "Yunjae Won",
-        "Hyeonbin Hwang",
-        "Minjoon Seo",
-        "Seong Joon Oh"
+        "Kartik Narayan",
+        "Tian Cao",
+        "Zhen Yang",
+        "Peng Zhou",
+        "Vishal M. Patel"
       ],
-      "link": "http://arxiv.org/abs/2612.15491v1",
-      "published": "2026-12-09",
+      "link": "http://arxiv.org/abs/2612.17347v1",
+      "published": "2026-12-10",
       "categories": [
-        "cs.LG",
+        "cs.CV",
         "cs.AI",
-        "cs.CL"
+        "cs.IR"
       ]
     },
     "analysis": {
-      "key_methods": "The first approach of this paper was to use an algorithm that was able to predict how much of the teacher’s behavior mig...",
-      "datasets": "I've been a teacher of my entire career and I've always loved the way that I could do it.",
-      "future_work": "The use of this technique has been shown to improve the performance of the students, and this is the reason why we use i..."
+      "key_methods": "1.",
+      "datasets": "Huge new features in the Windows 8.",
+      "future_work": "The use of multi-image visualisation technologies to produce a multispectral image is one of the most common tasks of th..."
     }
   },
   {
     "paper": {
-      "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
-      "summary": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and frequency satisfy the monitoring request. To address these limitations, we propose StreamJIT (Just-in-Time), which decouples answer preparation from notification delivery to enable low-latency responses and accurate proactive notifications. Its duplex architecture advances perception and candidate answer generation in parallel on shared visual features, moving part of answer computation before triggering while maintaining continuous observation. A temporal notification module learns when to deli",
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We argue that precise control belongs instead in explicit pixel space, and introduce Code as Pixels, a training-free framework that guides image diffusion with language model programs. At an intermediate step, we decode the one-step clean latent estimate for a coding agent to inspect and edit pixels, th",
       "authors": [
-        "Xuyi Yang",
-        "Xiaohan Wang",
-        "Wenhao Zhang",
-        "Chenlong Wang",
-        "Ziyu Xu"
+        "Hongyang Du",
+        "Yunfei Xie",
+        "Cheng Wan",
+        "Xiaoyan Cong",
+        "Shihang Gui"
       ],
-      "link": "http://arxiv.org/abs/2612.15490v1",
-      "published": "2026-12-09",
+      "link": "http://arxiv.org/abs/2612.17346v1",
+      "published": "2026-12-10",
       "categories": [
         "cs.CV"
       ]
     },
     "analysis": {
-      "key_methods": "The data was obtained by applying a logistic regression.",
-      "datasets": "The first step before this is to make it easy to implement the data, and we'll write a few in the future.",
-      "future_work": "Decomposing the Future of Video Interaction with Postscript/Recurrent Programming\nFuture research: Decomposing the Futur..."
+      "key_methods": "For a number of reasons, the number of pixels in the same region is not necessarily a significant difference.",
+      "datasets": "[The code in this post is a reference to a Python implementation of the Pixels API.",
+      "future_work": "Please note: I have not yet published a paper on the feasibility of using Pixels as a Pixels library."
     }
   },
   {
     "paper": {
-      "title": "On the science of autonomous research and discovery I",
-      "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoretical models and realistic experiments (frontier LLMs hill-climbing real optimization tasks in a simple harness loop). Our theoretical model allows us to measure the dependence of performance on details of the task and agent, monitor the idea diversity of solutions, and tune the task structure from fully sequential to fully parallelizable. We (empirically and theoretically) find that continual learn",
+      "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+      "summary": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian methods handle only one open water surface or thin glass that does not bend light. We present VITRO, a Gaussian ray tracing method that refracts each ray through a closed container and confines a medium to its interior. With the container, medium, and object kept separate, the object renders alone at 394 FPS, over 4,000x faster than implicit methods. In real captures, however, occluders and reflections leave some directions poorly observed, wrapping the extracted object in a s",
       "authors": [
-        "Tianze Jiang",
-        "Dayal Singh Kalra",
-        "Dhruva Karkada",
-        "Ethan Lake",
-        "Noam Levi"
+        "Li-Zhong Szu-Tu",
+        "Ting-Lin Wu",
+        "Chia-Jui Chang",
+        "He Syu",
+        "Yi-Ruei Liu"
       ],
-      "link": "http://arxiv.org/abs/2612.15488v1",
-      "published": "2026-12-09",
+      "link": "http://arxiv.org/abs/2612.17345v1",
+      "published": "2026-12-10",
       "categories": [
-        "cs.AI",
-        "cond-mat.dis-nn",
-        "cs.LG",
-        "cs.MA"
+        "cs.CV"
+      ]
+    },
+    "analysis": {
+      "key_methods": "1) An analysis of the optical properties of objects by Gaussian Ray Tracing.",
+      "datasets": "Fracturing objects with Gaussian Ray Tracing.",
+      "future_work": "Using Gaussian Ray Tracing."
+    }
+  },
+  {
+    "paper": {
+      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+      "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simple observation: conditioning a video model on sparse keyframes improves the physical plausibility of the videos generated through interpolation. Motivated by this property, we introduce SoPhy, a method for improving physical plausibility with self-distillation. We first adapt a pretrained video diffusion model to keyframe interpolation and use it as a teacher for a student without the additional ke",
+      "authors": [
+        "Md Haider Zama",
+        "David Romero",
+        "Salman Khan",
+        "Ivan Laptev",
+        "Fabio Pizzati"
+      ],
+      "link": "http://arxiv.org/abs/2612.17344v1",
+      "published": "2026-12-10",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "analysis": {
+      "key_methods": "The study was conducted by the University of Cambridge, MA (University of Cambridge), the Department of Physics (Departm...",
+      "datasets": "http://www.",
+      "future_work": "In contrast to traditional methods of producing complex electronic images, the use of light waves increases the chance o..."
+    }
+  },
+  {
+    "paper": {
+      "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+      "summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or driving vehicles. As a result, current metric depth estimators rely heavily on synthetic datasets or narrow sensor domains, causing severe generalization errors when applied to arbitrary and unconstrained real-world inputs. In this work, we unlock vast quantities of in-the-wild supervision by leveraging accidental rulers - objects present in images and videos, whose physical dimensions are known or can be found on the Internet. To utilize these cues, we introduce an agentic p",
+      "authors": [
+        "Guangzhao He",
+        "Linyi Jin",
+        "Pratul P. Srinivasan",
+        "Hadar Averbuch-Elor",
+        "Wei-Chiu Ma"
+      ],
+      "link": "http://arxiv.org/abs/2612.17342v1",
+      "published": "2026-12-10",
+      "categories": [
+        "cs.CV"
       ]
     },
     "analysis": {
       "key_methods": ".",
-      "datasets": "The first example of how we can use computer models to test our ideas is the OpenCV paper, about how we can use the Open...",
-      "future_work": "I."
-    }
-  },
-  {
-    "paper": {
-      "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
-      "summary": "Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captured by the encoder, regardless of query density. We introduce CROSSBOW, an efficient, lightweight adapter that refines the representation of a frozen, pretrained reconstruction model and thereby enabling fine-grained high-resolution reconstruction. Our core innovation is to decouple high-resolution spatial detail from multi-frame reasoning, by injecting features from a frozen 2D foundation model into intermediate encoder blocks. This enables the frozen decoder to read out sharp, high-resolution ",
-      "authors": [
-        "Jisang Han",
-        "Pedro Vélez",
-        "Mehdi S. M. Sajjadi",
-        "Seungryong Kim",
-        "Thiemo Alldieck"
-      ],
-      "link": "http://arxiv.org/abs/2612.15486v1",
-      "published": "2026-12-09",
-      "categories": [
-        "cs.CV"
-      ]
-    },
-    "analysis": {
-      "key_methods": ".",
-      "datasets": "Here is a new paper that we have done with several datasets from the data collection tool.",
-      "future_work": "We’re looking at an even more powerful form of high-resolution computer-based computing."
-    }
-  },
-  {
-    "paper": {
-      "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
-      "summary": "Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence regions in feed-forward 3D foundation models. Such filtering, however, only removes distractors without recovering the static content they occlude, leaving holes in the reconstruction. We present DiFF3R, a feed-forward framework that approaches distractor-free reconstruction as a completion task, performed directly in the representation space of a 3D foundation model. Our key insight is that this space inherently supports both identifying the distractor-corrupted tokens and retrieving the occlud",
-      "authors": [
-        "Yeji Choi",
-        "Paul Hyunbin Cho",
-        "Claire Kim",
-        "Jaewon Min",
-        "Jin Hyeon Kim"
-      ],
-      "link": "http://arxiv.org/abs/2612.15485v1",
-      "published": "2026-12-09",
-      "categories": [
-        "cs.CV"
-      ]
-    },
-    "analysis": {
-      "key_methods": "The cross-view feature was created using the cross-view feature, which provides a means to create a cross-view of a 3D m...",
-      "datasets": ".",
-      "future_work": "In this paper, we will show how the 3D rendering of a 3D model of a 3D model of a 3D model of a 3D model of a 3D model o..."
+      "datasets": "The following graphs show data on the dataset of the U.",
+      "future_work": "A simple, reliable, and inexpensive way to measure surface surface temperatures, temperature, and temperature changes in..."
     }
   }
 ]
