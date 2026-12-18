@@ -1,122 +1,116 @@
 [
   {
     "paper": {
-      "title": "Pairing in models of high-$T_c$ superconductivity governed by an emergent resonance",
-      "summary": "Despite decades of numerical and experimental progress, the microscopic organizing principle underlying the rich pairing physics in Hubbard and $t$-$J$ models of high-$T_c$ superconductivity has remained elusive. Combining large-scale numerical simulations with analytical theory, we discover a crossover between extended and tightly bound pairs, common to both models. This crossover is governed by an emergent resonance between two qualitatively distinct microscopic pairing channels: magnetic-polaron pairs and tightly bound dopant pairs. A two-channel theory provides a quantitative framework for understanding the pair wavefunction and binding energy. Remarkably, Hubbard and $t$-$J$ models at cuprate-relevant parameters lie close to this resonance. Our results thus identify the emergent reson",
+      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to predict a heatmap and a depth map for each waypoint, and camera geometry lifts them into 3D. We train the decoder jointly with LoRA adapters in the video DiT, using trajectory supervision only. Across seven test sets, AMoMo lowers the average displacement error to 13.8 cm from 24.7 cm for the stronge",
       "authors": [
-        "Tizian Blatz",
-        "Pit Bermes",
-        "Hannah Lange",
-        "Ulrich Schollwöck",
-        "Fabian Grusdt"
+        "Xiaoqian Liang",
+        "Hongyuan Chen",
+        "Yongshan Zhu",
+        "Binbin Huang",
+        "Anpei Chen"
       ],
-      "link": "http://arxiv.org/abs/2612.27230v1",
-      "published": "2026-12-16",
+      "link": "http://arxiv.org/abs/2612.29449v1",
+      "published": "2026-12-17",
       "categories": [
-        "cond-mat.str-el",
-        "cond-mat.quant-gas",
-        "cond-mat.supr-con"
+        "cs.CV"
       ]
     },
     "analysis": {
-      "key_methods": "We used a model of the superconductivity induced in the model.",
-      "datasets": "The proposed method is to test the high-density energy density of a small region of the magnetosphere, and then describe...",
-      "future_work": "The new low-energy quantum information system based on a single electron and a single electron."
+      "key_methods": "In this post, I will get to do a second post on the idea of an algorithm that gives the data to the data set of a world ...",
+      "datasets": "The next big thing that I see is the new \"next big picture\" model and the \"next big picture\" model.",
+      "future_work": "I think this is a big step forward for our research."
     }
   },
   {
     "paper": {
-      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-      "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight, we design noisy semantic learning, which uses a semantic denoiser to align noisy latents with pretrained representations. We identify and overcome four obstacles (information hacking, high-noise bias, clean-target confusion, and channel imbalance), unlocking its potential to shift the trade-off. Moreover, we establish a principle for choosing and even combining representation",
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study of post-hoc dimensionality reduction methods across multiple modern embedding backbones, compression ratios, and downstream tasks. As an additional contribution, we introduce GeoPres, a simple and flexible dimensionality reduction method that explicitly preserves spatial geometry in the form of a linear map directly trained to preserve pairwise distances. Our experiments yield both coarse and fine-grained empirical profiles of different post-hoc dimensionality reductions, high",
       "authors": [
-        "Shilong Zhang",
-        "Shoufa Chen",
-        "Yatai Ji",
-        "Hui Ding",
-        "Wei Peng"
+        "Konstantinos Kalyfommatos",
+        "Andrianos Michail",
+        "Marius Huber",
+        "Bill Psomas",
+        "Simon Clematide"
       ],
-      "link": "http://arxiv.org/abs/2612.27231v1",
-      "published": "2026-12-16",
+      "link": "http://arxiv.org/abs/2612.29450v1",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ]
+    },
+    "analysis": {
+      "key_methods": "Figure 1.",
+      "datasets": "References\nFurther reading\nP.",
+      "future_work": "We propose the concept of a post-hoc-futuristic time-frame and time-frame."
+    }
+  },
+  {
+    "paper": {
+      "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+      "summary": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism fundamentally conflicts with the stochastic sampling that GRPO's policy-gradient framework requires. Existing work bridges the gap through ODE-to-SDE conversion, transforming the deterministic ODE into an equivalent SDE to inject the noise GRPO needs, but the resulting samplers are inefficient and converge slowly. We propose a groupwise policy optimization algorithm that directly learns from the relative ranking among samples drawn from the same prompt. Intuitively, the model is t",
+      "authors": [
+        "Connor Dunlop",
+        "Pinar Yanardag"
+      ],
+      "link": "http://arxiv.org/abs/2612.29448v1",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "analysis": {
+      "key_methods": "In our first week of testing, we were able to see that we can use a method to reduce the number of times we are getting ...",
+      "datasets": "Efficient Reward Alignment for Video Flow Models by Listwise Ranking.",
+      "future_work": "A new method to analyze data for data-driven models with two-point functions:\nRSS: RSS is a simple, reliable way to dete..."
+    }
+  },
+  {
+    "paper": {
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces. DARC predicts outputs from recent anchors using latent-state and timestep geometry, calibrates this predictor from pre-call forecast errors, and reanchors once accumulated exposure indicates that further prediction is unreliable. It adds no neural evaluation on skipped steps and leaves the native schedule and solver ",
+      "authors": [
+        "Umair Nawaz",
+        "Ufaq Khan",
+        "Abdelrahman M. Shaker",
+        "Muhammad Haris Khan",
+        "Salman Khan"
+      ],
+      "link": "http://arxiv.org/abs/2612.29444v1",
+      "published": "2026-12-17",
       "categories": [
         "cs.CV",
-        "cs.AI",
-        "cs.MM"
+        "cs.AI"
       ]
     },
     "analysis": {
-      "key_methods": ".",
+      "key_methods": "Figure 2: Advanced Reanchoring from a Model-Based Model-Based Model-Based Model-Based Model-Based Model-Based Model-Base...",
       "datasets": "http://www.",
-      "future_work": "Early studies of the possibility of a multicenter approach to the language."
+      "future_work": "A new framework for analyzing the computational power of video games, and other data-driven applications, is the first t..."
     }
   },
   {
     "paper": {
-      "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
-      "summary": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the imagined future in each state. An imagination gate scales the attention from action tokens to the imagined future and leaves the future itself unchanged. Its two ends recover the two fixed policies exactly, and training only at these ends yields plausible actions at every gate in between. A lightweight gate policy, learned from task success on top of the frozen model, then sets the gate before each action chunk. On RoboTwin 2.0, Cardea reaches a success rate of 63.8% on seven hard",
+      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+      "summary": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects involved in another. For example, a scene depicting \"smoke rising from an incense stick and honey dripping from a spoon\" may instead show smoke emerging from the spoon. To address this, we introduce OctoPhys, a novel framework for disentangling concurrent physical events via an orthogonality objective that discourages interference between independent events and an alignment objective that promotes physically plausible dynamics for each event. Our experiments across VideoPhy2, OctoP",
       "authors": [
-        "Xiuyu Yang",
-        "Haoyu Zhen",
-        "Yuncong Yang",
-        "Junyi Cao",
-        "Xueyang Yu"
+        "Tahira Kazimi",
+        "Connor Dunlop",
+        "Shubhankar Borse",
+        "Munawar Hayat",
+        "Fatih Porikli"
       ],
-      "link": "http://arxiv.org/abs/2612.27229v1",
-      "published": "2026-12-16",
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ]
-    },
-    "analysis": {
-      "key_methods": "A.",
-      "datasets": "2.",
-      "future_work": "I think the idea of robots is a good idea."
-    }
-  },
-  {
-    "paper": {
-      "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
-      "summary": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often proprietary, making these systems difficult to reproduce and study. We hypothesize that generalizable visual geometry prediction need not rely on large-scale 3D supervision, i.e., multi-view representations can be learned from abundant videos without 3D annotations, and then adapted for 3D prediction with a modest amount of labeled data. Specifically, we pre-train a multi-view transformer on millions of clips from existing video datasets using dense correspondence prediction as the sole objective, and find that the learned features match or outperform those from other pre-train",
-      "authors": [
-        "Zhongxiao Cong",
-        "Alan Z. Song",
-        "Andrew Owens",
-        "Shubham Tulsiani"
-      ],
-      "link": "http://arxiv.org/abs/2612.27228v1",
-      "published": "2026-12-16",
+      "link": "http://arxiv.org/abs/2612.29445v1",
+      "published": "2026-12-17",
       "categories": [
         "cs.CV"
       ]
     },
     "analysis": {
-      "key_methods": ".",
-      "datasets": "In the last post we discussed a few things we wanted to add to the API.",
-      "future_work": "We are pleased to announce the OpenVGL OpenVGL OpenVGL OpenVGL OpenVGL OpenVGL OpenVGL OpenVGL OpenVGL OpenVGL OpenVGL O..."
-    }
-  },
-  {
-    "paper": {
-      "title": "Sampling a Language Model by Perturbing Its Weights",
-      "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect drawing an entire model from a distribution of models centered around the original, and always pick its top-1 prediction. We call this process weight-space sampling, and show that the generations using weight-space sampling perform similar to standard token-space sampling. First, we define a model's top-1 distribution, the frequency with which each token is the top-1 prediction of nearby models, and show that it closely matches the original model's token distribution at some temperature. The top-1 ",
-      "authors": [
-        "Akshat Gupta",
-        "Alexander Lu",
-        "Janice May Lin",
-        "Marquita Ellis",
-        "Leshem Choshen"
-      ],
-      "link": "http://arxiv.org/abs/2612.27227v1",
-      "published": "2026-12-16",
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ]
-    },
-    "analysis": {
-      "key_methods": "\"An experiment using text-based techniques is a long-term approach to studying the language, and it allows us to develop...",
-      "datasets": "There are multiple ways to build a language model about the complexity of the language.",
-      "future_work": "Perturbing its Weights."
+      "key_methods": "ICT, ECT, and ECT, and ECT, respectively.",
+      "datasets": "The following are part of the same series of experiments:\nThe following are part of the same series of experiments:\nThe ...",
+      "future_work": "(2010) http://www."
     }
   }
 ]
