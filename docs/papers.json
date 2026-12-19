@@ -1,29 +1,6 @@
 [
   {
     "paper": {
-      "title": "AMoMo: The Future as a Query for World Motion Models",
-      "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to predict a heatmap and a depth map for each waypoint, and camera geometry lifts them into 3D. We train the decoder jointly with LoRA adapters in the video DiT, using trajectory supervision only. Across seven test sets, AMoMo lowers the average displacement error to 13.8 cm from 24.7 cm for the stronge",
-      "authors": [
-        "Xiaoqian Liang",
-        "Hongyuan Chen",
-        "Yongshan Zhu",
-        "Binbin Huang",
-        "Anpei Chen"
-      ],
-      "link": "http://arxiv.org/abs/2612.29449v1",
-      "published": "2026-12-17",
-      "categories": [
-        "cs.CV"
-      ]
-    },
-    "analysis": {
-      "key_methods": "In this post, I will get to do a second post on the idea of an algorithm that gives the data to the data set of a world ...",
-      "datasets": "The next big thing that I see is the new \"next big picture\" model and the \"next big picture\" model.",
-      "future_work": "I think this is a big step forward for our research."
-    }
-  },
-  {
-    "paper": {
       "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
       "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study of post-hoc dimensionality reduction methods across multiple modern embedding backbones, compression ratios, and downstream tasks. As an additional contribution, we introduce GeoPres, a simple and flexible dimensionality reduction method that explicitly preserves spatial geometry in the form of a linear map directly trained to preserve pairwise distances. Our experiments yield both coarse and fine-grained empirical profiles of different post-hoc dimensionality reductions, high",
       "authors": [
@@ -41,9 +18,32 @@
       ]
     },
     "analysis": {
-      "key_methods": "Figure 1.",
-      "datasets": "References\nFurther reading\nP.",
-      "future_work": "We propose the concept of a post-hoc-futuristic time-frame and time-frame."
+      "key_methods": "Stretching at the end of the day with the post-Hoc Dimensionality Reduction of Text Embeddings.",
+      "datasets": "1.",
+      "future_work": "A Review."
+    }
+  },
+  {
+    "paper": {
+      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to predict a heatmap and a depth map for each waypoint, and camera geometry lifts them into 3D. We train the decoder jointly with LoRA adapters in the video DiT, using trajectory supervision only. Across seven test sets, AMoMo lowers the average displacement error to 13.8 cm from 24.7 cm for the stronge",
+      "authors": [
+        "Xiaoqian Liang",
+        "Hongyuan Chen",
+        "Yongshan Zhu",
+        "Binbin Huang",
+        "Anpei Chen"
+      ],
+      "link": "http://arxiv.org/abs/2612.29449v1",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "analysis": {
+      "key_methods": "The dataset was built at a time when most computers are running in a particular CPU.",
+      "datasets": "Guru: Is Motion Modeling a Problem?\nLiam: Is Motion Modeling a Problem?\nMoshid: Motion Models, in Motion Models.",
+      "future_work": "The Future of Motion Model Modeling."
     }
   },
   {
@@ -61,9 +61,9 @@
       ]
     },
     "analysis": {
-      "key_methods": "In our first week of testing, we were able to see that we can use a method to reduce the number of times we are getting ...",
-      "datasets": "Efficient Reward Alignment for Video Flow Models by Listwise Ranking.",
-      "future_work": "A new method to analyze data for data-driven models with two-point functions:\nRSS: RSS is a simple, reliable way to dete..."
+      "key_methods": "To demonstrate the ability to perform the algorithm, we used the following algorithm:\nThe algorithm is based on the foll...",
+      "datasets": "The new model is only usable for videos in the dataset.",
+      "future_work": "In this article, we will try to understand the key steps that can be implemented in order to make a better use of the ex..."
     }
   },
   {
@@ -85,9 +85,9 @@
       ]
     },
     "analysis": {
-      "key_methods": "Figure 2: Advanced Reanchoring from a Model-Based Model-Based Model-Based Model-Based Model-Based Model-Based Model-Base...",
-      "datasets": "http://www.",
-      "future_work": "A new framework for analyzing the computational power of video games, and other data-driven applications, is the first t..."
+      "key_methods": "The algorithm was used to determine the intensity of a video for each video within the frame, and to determine the dista...",
+      "datasets": "The latest \"Journey to the Edge\" video is available at the link below.",
+      "future_work": "Adaptive learning and visualization skills, in particular, will also explore the development of algorithms to visualize ..."
     }
   },
   {
@@ -108,9 +108,9 @@
       ]
     },
     "analysis": {
-      "key_methods": "ICT, ECT, and ECT, and ECT, respectively.",
-      "datasets": "The following are part of the same series of experiments:\nThe following are part of the same series of experiments:\nThe ...",
-      "future_work": "(2010) http://www."
+      "key_methods": ".",
+      "datasets": "1) The main source of the video is the presence of a video, and the video is only a small portion of the video.",
+      "future_work": "In addition to the study of the temporal correlations between the time-period and the time-period, the authors propose t..."
     }
   }
 ]

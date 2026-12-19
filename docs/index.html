@@ -54,22 +54,9 @@
   <div class="stat"><div class="n">5</div><div class="l">Papers</div></div>
   <div class="stat"><div class="n">distilgpt2</div><div class="l">LLM Model</div></div>
   <div class="stat"><div class="n">large language m</div><div class="l">Query</div></div>
-  <div class="stat"><div class="n">2026-12-18</div><div class="l">Updated UTC</div></div>
+  <div class="stat"><div class="n">2026-12-19</div><div class="l">Updated UTC</div></div>
 </div>
 <main>
-<div class="card">
-  <div class="card-header">
-    <h2><a href="http://arxiv.org/abs/2612.29449v1" target="_blank" rel="noopener">AMoMo: The Future as a Query for World Motion Models</a></h2>
-    <span class="meta">Published: 2026-12-17 | Authors: Xiaoqian Liang, Hongyuan Chen, Yongshan Zhu, Binbin Huang, Anpei Chen | Tags: cs.CV</span>
-  </div>
-  <div class="card-body">
-    <section class="full"><h3>Abstract</h3><p>We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to predict a heatmap and a depth map for each waypoint, and camera geometry lifts them into 3D. We train the decoder jointly with LoRA adapters in the video DiT, using trajectory supervision only. Across seven test sets, AMoMo lowers the average displacement error to 13.8 cm from 24.7 cm for the stronge</p></section>
-    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>In this post, I will get to do a second post on the idea of an algorithm that gives the data to the data set of a world ...</p></section>
-    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>The next big thing that I see is the new "next big picture" model and the "next big picture" model.</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>I think this is a big step forward for our research.</p></section>
-  </div>
-</div>
-
 <div class="card">
   <div class="card-header">
     <h2><a href="http://arxiv.org/abs/2612.29450v1" target="_blank" rel="noopener">On Post-Hoc Dimensionality Reduction of Text Embeddings</a></h2>
@@ -77,11 +64,24 @@
   </div>
   <div class="card-body">
     <section class="full"><h3>Abstract</h3><p>Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study of post-hoc dimensionality reduction methods across multiple modern embedding backbones, compression ratios, and downstream tasks. As an additional contribution, we introduce GeoPres, a simple and flexible dimensionality reduction method that explicitly preserves spatial geometry in the form of a linear map directly trained to preserve pairwise distances. Our experiments yield both coarse and fine-grained empirical profiles of different post-hoc dimensionality reductions, high</p></section>
-    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>Figure 1.</p></section>
-    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>References
-Further reading
-P.</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>We propose the concept of a post-hoc-futuristic time-frame and time-frame.</p></section>
+    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>Stretching at the end of the day with the post-Hoc Dimensionality Reduction of Text Embeddings.</p></section>
+    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>1.</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>A Review.</p></section>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <h2><a href="http://arxiv.org/abs/2612.29449v1" target="_blank" rel="noopener">AMoMo: The Future as a Query for World Motion Models</a></h2>
+    <span class="meta">Published: 2026-12-17 | Authors: Xiaoqian Liang, Hongyuan Chen, Yongshan Zhu, Binbin Huang, Anpei Chen | Tags: cs.CV</span>
+  </div>
+  <div class="card-body">
+    <section class="full"><h3>Abstract</h3><p>We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to predict a heatmap and a depth map for each waypoint, and camera geometry lifts them into 3D. We train the decoder jointly with LoRA adapters in the video DiT, using trajectory supervision only. Across seven test sets, AMoMo lowers the average displacement error to 13.8 cm from 24.7 cm for the stronge</p></section>
+    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>The dataset was built at a time when most computers are running in a particular CPU.</p></section>
+    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>Guru: Is Motion Modeling a Problem?
+Liam: Is Motion Modeling a Problem?
+Moshid: Motion Models, in Motion Models.</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>The Future of Motion Model Modeling.</p></section>
   </div>
 </div>
 
@@ -92,10 +92,10 @@ P.</p></section>
   </div>
   <div class="card-body">
     <section class="full"><h3>Abstract</h3><p>Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism fundamentally conflicts with the stochastic sampling that GRPO's policy-gradient framework requires. Existing work bridges the gap through ODE-to-SDE conversion, transforming the deterministic ODE into an equivalent SDE to inject the noise GRPO needs, but the resulting samplers are inefficient and converge slowly. We propose a groupwise policy optimization algorithm that directly learns from the relative ranking among samples drawn from the same prompt. Intuitively, the model is t</p></section>
-    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>In our first week of testing, we were able to see that we can use a method to reduce the number of times we are getting ...</p></section>
-    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>Efficient Reward Alignment for Video Flow Models by Listwise Ranking.</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>A new method to analyze data for data-driven models with two-point functions:
-RSS: RSS is a simple, reliable way to dete...</p></section>
+    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>To demonstrate the ability to perform the algorithm, we used the following algorithm:
+The algorithm is based on the foll...</p></section>
+    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>The new model is only usable for videos in the dataset.</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>In this article, we will try to understand the key steps that can be implemented in order to make a better use of the ex...</p></section>
   </div>
 </div>
 
@@ -106,9 +106,9 @@ RSS: RSS is a simple, reliable way to dete...</p></section>
   </div>
   <div class="card-body">
     <section class="full"><h3>Abstract</h3><p>Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces. DARC predicts outputs from recent anchors using latent-state and timestep geometry, calibrates this predictor from pre-call forecast errors, and reanchors once accumulated exposure indicates that further prediction is unreliable. It adds no neural evaluation on skipped steps and leaves the native schedule and solver </p></section>
-    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>Figure 2: Advanced Reanchoring from a Model-Based Model-Based Model-Based Model-Based Model-Based Model-Based Model-Base...</p></section>
-    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>http://www.</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>A new framework for analyzing the computational power of video games, and other data-driven applications, is the first t...</p></section>
+    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>The algorithm was used to determine the intensity of a video for each video within the frame, and to determine the dista...</p></section>
+    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>The latest "Journey to the Edge" video is available at the link below.</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>Adaptive learning and visualization skills, in particular, will also explore the development of algorithms to visualize ...</p></section>
   </div>
 </div>
 
@@ -119,16 +119,14 @@ RSS: RSS is a simple, reliable way to dete...</p></section>
   </div>
   <div class="card-body">
     <section class="full"><h3>Abstract</h3><p>Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects involved in another. For example, a scene depicting "smoke rising from an incense stick and honey dripping from a spoon" may instead show smoke emerging from the spoon. To address this, we introduce OctoPhys, a novel framework for disentangling concurrent physical events via an orthogonality objective that discourages interference between independent events and an alignment objective that promotes physically plausible dynamics for each event. Our experiments across VideoPhy2, OctoP</p></section>
-    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>ICT, ECT, and ECT, and ECT, respectively.</p></section>
-    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>The following are part of the same series of experiments:
-The following are part of the same series of experiments:
-The ...</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>(2010) http://www.</p></section>
+    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>.</p></section>
+    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>1) The main source of the video is the presence of a video, and the video is only a small portion of the video.</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>In addition to the study of the temporal correlations between the time-period and the time-period, the authors propose t...</p></section>
   </div>
 </div>
 </main>
 <footer>
   <a href="https://github.com/PranayMahendrakar/arxiv-llm-analyzer">PranayMahendrakar/arxiv-llm-analyzer</a>
-  | Powered by DistilGPT2 (HuggingFace Transformers) | No API keys | 2026-12-18 12:00 UTC
+  | Powered by DistilGPT2 (HuggingFace Transformers) | No API keys | 2026-12-19 11:31 UTC
 </footer>
 </body></html>
