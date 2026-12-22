@@ -54,95 +54,76 @@
   <div class="stat"><div class="n">5</div><div class="l">Papers</div></div>
   <div class="stat"><div class="n">distilgpt2</div><div class="l">LLM Model</div></div>
   <div class="stat"><div class="n">large language m</div><div class="l">Query</div></div>
-  <div class="stat"><div class="n">2026-12-21</div><div class="l">Updated UTC</div></div>
+  <div class="stat"><div class="n">2026-12-22</div><div class="l">Updated UTC</div></div>
 </div>
 <main>
 <div class="card">
   <div class="card-header">
-    <h2><a href="http://arxiv.org/abs/2612.31363v1" target="_blank" rel="noopener">Delta3R: Delta Memory for Streaming 3D Reconstruction</a></h2>
-    <span class="meta">Published: 2026-12-18 | Authors: Yang Liu, Zhenwei Wang, Yijia Guo, Pengfei Wang, Chenjie Cao | Tags: cs.CV</span>
+    <h2><a href="http://arxiv.org/abs/2612.35528v1" target="_blank" rel="noopener">Atlas: Persistent Spatial Memory for Map-Grounded World Generation</a></h2>
+    <span class="meta">Published: 2026-12-21 | Authors: Alexander Pondaven, Jenny Seidenschwarz, Sirish Srinivasan, Philip Torr, Jeffrey Hawke | Tags: cs.CV, cs.AI, cs.LG</span>
   </div>
   <div class="card-body">
-    <section class="full"><h3>Abstract</h3><p>Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly updates a fixed-size recurrent state using all tokens in an incoming frame, with content-adaptive write strengths. This frame-wise delta rule enables bidirectional intra-frame interaction while preserving cross-frame causality. Equipped with the bespoke chunkwise update implementation, it reduces module-level peak memory by approximately 40% compared with token-wise KDA. Anchored sl</p></section>
-    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>For the current version of the program, the program's input method is defined below:
-If the input method is used, the pr...</p></section>
-    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>The current memory for the old generation of video players (such as the HDTV) is about 100% efficient.</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>A key component of the Delta3R is the ability to interpret the data produced from the data in the pipeline.</p></section>
+    <section class="full"><h3>Abstract</h3><p>Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down map of the world, conditioned on an expandable memory that spans the explored world. Because the model generates its own map, memory cells can be tied to map locations, so the memory is read and upda</p></section>
+    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>The paper was supported by the National Science Foundation and the Department of Energy.</p></section>
+    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>There are a few ways to look at the data in the graph as well, but I’m sure the most important is to look at the dataset...</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>Explore new ways to map a world, and help improve the current map-grounding model.</p></section>
   </div>
 </div>
 
 <div class="card">
   <div class="card-header">
-    <h2><a href="http://arxiv.org/abs/2612.31362v1" target="_blank" rel="noopener">Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges</a></h2>
-    <span class="meta">Published: 2026-12-18 | Authors: Shengqiong Wu, Yu Zhao, Tianjie Ju, Jundong Xu, Bobo Li | Tags: cs.CV</span>
+    <h2><a href="http://arxiv.org/abs/2612.35527v1" target="_blank" rel="noopener">StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache</a></h2>
+    <span class="meta">Published: 2026-12-21 | Authors: Bin Xiao, Yuanhao Guo, Li Yuan, Yonghong Tian, Weihao Yu | Tags: cs.CL, cs.AI, cs.LG</span>
   </div>
   <div class="card-body">
-    <section class="full"><h3>Abstract</h3><p>The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We organize it into five parts. Part I motivates why spatial intelligence matters now, traces how the representation of space has evolved, and gives a working definition. Part II lays the groundwork in Spatial</p></section>
-    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>Invasive computer-based methods
-
-A simple computer
-A computer
-A computer
-A computer
-A computer
-A computer
-A computer
-A c...</p></section>
-    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>1.</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>Gertz and colleagues are now collaborating on a new model for how we can build a network of network structures that can ...</p></section>
+    <section class="full"><h3>Abstract</h3><p>Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a correction only when the query shifts substantially, but faces two bottlenecks in large batches of distinct requests: (1) unaligned per-request corrections amplify batch-level correction rates sharply with batch size (13.98% to 83.50% from B=1 to B=32 at 15K in a ShadowKV-based adaptive port, and 15.87% to 88.97% at 60K in FreeKV); and (2) in FreeKV, speculative recall overlap with computation col</p></section>
+    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>.</p></section>
+    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>The most common form of a query for a query is the "first time" of an API call, and the "last time" is a first time quer...</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>This paper is supported by the Office of the National Science Foundation and the National Science Foundation.</p></section>
   </div>
 </div>
 
 <div class="card">
   <div class="card-header">
-    <h2><a href="http://arxiv.org/abs/2612.31361v1" target="_blank" rel="noopener">CaRP: Confidence and Reliability in Parsing</a></h2>
-    <span class="meta">Published: 2026-12-18 | Authors: Morgan Fung, Mohammed Wazir Adain, Ritvik Pandey | Tags: cs.LG</span>
+    <h2><a href="http://arxiv.org/abs/2612.35525v1" target="_blank" rel="noopener">TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models</a></h2>
+    <span class="meta">Published: 2026-12-21 | Authors: Yufeng Yuan, Shuaiting Li, Jiahao Wang, Jingye Chen, Qiuyu Wang | Tags: cs.CV</span>
   </div>
   <div class="card-body">
-    <section class="full"><h3>Abstract</h3><p>Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which predictions are wrong.   We introduce CaRP (Confidence and Reliability in Parsing), a benchmark for evaluating calibration, error discrimination, and high-confidence errors at the word and block levels. We define the correctness target used to evaluate each confidence score and specify which parsed outputs are included in our analysis. We evaluate three specialized parsing providers and two prompted vision-language models on 300 PDFs spanning 644 pages. We assess words by agreement with aligned ground-truth text. For b</p></section>
-    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>1.</p></section>
-    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>There are no major differences in a given dataset.</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>How the world works with a data processing system.</p></section>
+    <section class="full"><h3>Abstract</h3><p>Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video diffusion models, directly applying it to causal world models causes severe visual degradation over long-horizon rollouts. We trace this temporal drift to causal context propagation: key/value (K/V) projections commit each video chunk into the KV cache once, which is then repeatedly queried by subsequent chunks across multiple denoising steps while continuous latent rollouts progressively compound errors forward. Relying on local, chunk-independent reconstruction objectives, standard quantizers </p></section>
+    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>P.</p></section>
+    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>.</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>The study of temporal response-aware calibration techniques in the study of temporal response-aware calibration techniqu...</p></section>
   </div>
 </div>
 
 <div class="card">
   <div class="card-header">
-    <h2><a href="http://arxiv.org/abs/2612.31360v1" target="_blank" rel="noopener">WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion</a></h2>
-    <span class="meta">Published: 2026-12-18 | Authors: Kiet A. Nguyen, Aneesh Vartakavi, Serdar Cellat, Ismini Lourentzou | Tags: cs.CV, cs.LG</span>
+    <h2><a href="http://arxiv.org/abs/2612.35524v1" target="_blank" rel="noopener">Omni-Agent: Harnessing Agents for Any Modality</a></h2>
+    <span class="meta">Published: 2026-12-21 | Authors: Hao Fei, Mingyang Hao, Tianjie Ju, Bobo Li, Shengqiong Wu | Tags: cs.CV</span>
   </div>
   <div class="card-body">
-    <section class="full"><h3>Abstract</h3><p>Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We introduce WEAVE, a feed-forward framework that supports variable numbers of references without per-scene fine-tuning. WEAVE uses camera poses and depths predicted by a strong frozen geometry model to reproject each reference into the target view. These projections form two complementary conditioning inputs: a merged query warp (Q-Warp) providing a target-aligned estimate, and separate reference warps (R-Warps) retaining view-specific details and disagreements that merging would discard. WEAVE combines these inputs</p></section>
-    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>Figure 1.</p></section>
-    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>In the previous article, I mentioned the 3D Geometry for Reference-Guided Image Completion.</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>We've developed a way to do this, as we've developed a new method for 3D geometries with new data.</p></section>
+    <section class="full"><h3>Abstract</h3><p>The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed. Its Sense layer attaches perception operators to eleven such forms; they verify on the bytes how a file is decoded and read its content from coarse to fine. Its Mind layer solves each question along i</p></section>
+    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>This paper has been used to evaluate the feasibility of the ability of multi-agent and non-agent implementations of Omni...</p></section>
+    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>The most common one is if you wanted to do something specific and that has yet to be done.</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>Using the MCTs to investigate potential human-agent interactions is a potential new approach to understanding the ways i...</p></section>
   </div>
 </div>
 
 <div class="card">
   <div class="card-header">
-    <h2><a href="http://arxiv.org/abs/2612.31359v1" target="_blank" rel="noopener">Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis</a></h2>
-    <span class="meta">Published: 2026-12-18 | Authors: Yifan Lin, Bowen Li, Ziyong Ma, Patrick Yin, Wenshan Wang | Tags: cs.RO</span>
+    <h2><a href="http://arxiv.org/abs/2612.35523v1" target="_blank" rel="noopener">States Before Pixels: Large-scale Text-to-Video Generation in Representation Space</a></h2>
+    <span class="meta">Published: 2026-12-21 | Authors: Tianxing Wu, Yuanzheng Ci, Kaixin Ding, Xin Tao, Pengfei Wan | Tags: cs.CV</span>
   </div>
   <div class="card-body">
-    <section class="full"><h3>Abstract</h3><p>Learning humanoid loco-manipulation often relies on task-specific motion references and imitation-based training. Collecting or generating these references is costly, and generalizing to diverse start and goal configurations may require strategies beyond those demonstrated. Initializing reinforcement learning from diverse intermediate task states offers a way to explore alternative strategies in simulation. We hypothesize that when learning contact-rich skills on high-degree-of-freedom robots, the benefit of diverse resets depends on the range of intermediate interactions the robot can sustain as the policy takes control. We propose ResetBot, an agentic approach to learning goal-conditioned whole-body skills without task-specific motion references. At its core, agentic reset synthesis uses</p></section>
-    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>1.</p></section>
-    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>Habitat:
-Habitat:
-Habitat:
-Habitat:
-Habitat:
-Habitat:
-Habitat:
-Habitat:
-Habitat:
-Habitat:.</p></section>
-    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>Using the genetic material that is used in the M.</p></section>
+    <section class="full"><h3>Abstract</h3><p>Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with the higher dimensionality of video representations posing additional challenges. In this paper, we demonstrate that native video representations can serve as effective modeling targets for large-scale, open-domain text-to-video generation. Our approach, WorldFlow, separates world-state modeling from visual rendering: a text-conditioned flow model first generates latent world states directly in native V-JEPA space, and a second-stage flow model then renders these states into high-quality videos in</p></section>
+    <section><h3>Key Methods <span class="ai-badge">AI</span></h3><p>The Open-Source Language was extracted from the Open-Source Source (Open source) Language.</p></section>
+    <section><h3>Datasets Used <span class="ai-badge">AI</span></h3><p>The most common data sets are the time frame of the data, which often has a small number of years.</p></section>
+    <section class="full"><h3>Future Work <span class="ai-badge">AI</span></h3><p>The future of image processing is important for this research, and the results are likely to be in the near future.</p></section>
   </div>
 </div>
 </main>
 <footer>
   <a href="https://github.com/PranayMahendrakar/arxiv-llm-analyzer">PranayMahendrakar/arxiv-llm-analyzer</a>
-  | Powered by DistilGPT2 (HuggingFace Transformers) | No API keys | 2026-12-21 14:17 UTC
+  | Powered by DistilGPT2 (HuggingFace Transformers) | No API keys | 2026-12-22 13:31 UTC
 </footer>
 </body></html>

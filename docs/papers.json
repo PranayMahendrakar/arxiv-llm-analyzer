@@ -1,115 +1,121 @@
 [
   {
     "paper": {
-      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
-      "summary": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly updates a fixed-size recurrent state using all tokens in an incoming frame, with content-adaptive write strengths. This frame-wise delta rule enables bidirectional intra-frame interaction while preserving cross-frame causality. Equipped with the bespoke chunkwise update implementation, it reduces module-level peak memory by approximately 40% compared with token-wise KDA. Anchored sl",
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down map of the world, conditioned on an expandable memory that spans the explored world. Because the model generates its own map, memory cells can be tied to map locations, so the memory is read and upda",
       "authors": [
-        "Yang Liu",
-        "Zhenwei Wang",
-        "Yijia Guo",
-        "Pengfei Wang",
-        "Chenjie Cao"
+        "Alexander Pondaven",
+        "Jenny Seidenschwarz",
+        "Sirish Srinivasan",
+        "Philip Torr",
+        "Jeffrey Hawke"
       ],
-      "link": "http://arxiv.org/abs/2612.31363v1",
-      "published": "2026-12-18",
-      "categories": [
-        "cs.CV"
-      ]
-    },
-    "analysis": {
-      "key_methods": "For the current version of the program, the program's input method is defined below:\nIf the input method is used, the pr...",
-      "datasets": "The current memory for the old generation of video players (such as the HDTV) is about 100% efficient.",
-      "future_work": "A key component of the Delta3R is the ability to interpret the data produced from the data in the pipeline."
-    }
-  },
-  {
-    "paper": {
-      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-      "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We organize it into five parts. Part I motivates why spatial intelligence matters now, traces how the representation of space has evolved, and gives a working definition. Part II lays the groundwork in Spatial",
-      "authors": [
-        "Shengqiong Wu",
-        "Yu Zhao",
-        "Tianjie Ju",
-        "Jundong Xu",
-        "Bobo Li"
-      ],
-      "link": "http://arxiv.org/abs/2612.31362v1",
-      "published": "2026-12-18",
-      "categories": [
-        "cs.CV"
-      ]
-    },
-    "analysis": {
-      "key_methods": "Invasive computer-based methods\n\nA simple computer\nA computer\nA computer\nA computer\nA computer\nA computer\nA computer\nA c...",
-      "datasets": "1.",
-      "future_work": "Gertz and colleagues are now collaborating on a new model for how we can build a network of network structures that can ..."
-    }
-  },
-  {
-    "paper": {
-      "title": "CaRP: Confidence and Reliability in Parsing",
-      "summary": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which predictions are wrong.   We introduce CaRP (Confidence and Reliability in Parsing), a benchmark for evaluating calibration, error discrimination, and high-confidence errors at the word and block levels. We define the correctness target used to evaluate each confidence score and specify which parsed outputs are included in our analysis. We evaluate three specialized parsing providers and two prompted vision-language models on 300 PDFs spanning 644 pages. We assess words by agreement with aligned ground-truth text. For b",
-      "authors": [
-        "Morgan Fung",
-        "Mohammed Wazir Adain",
-        "Ritvik Pandey"
-      ],
-      "link": "http://arxiv.org/abs/2612.31361v1",
-      "published": "2026-12-18",
-      "categories": [
-        "cs.LG"
-      ]
-    },
-    "analysis": {
-      "key_methods": "1.",
-      "datasets": "There are no major differences in a given dataset.",
-      "future_work": "How the world works with a data processing system."
-    }
-  },
-  {
-    "paper": {
-      "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
-      "summary": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We introduce WEAVE, a feed-forward framework that supports variable numbers of references without per-scene fine-tuning. WEAVE uses camera poses and depths predicted by a strong frozen geometry model to reproject each reference into the target view. These projections form two complementary conditioning inputs: a merged query warp (Q-Warp) providing a target-aligned estimate, and separate reference warps (R-Warps) retaining view-specific details and disagreements that merging would discard. WEAVE combines these inputs",
-      "authors": [
-        "Kiet A. Nguyen",
-        "Aneesh Vartakavi",
-        "Serdar Cellat",
-        "Ismini Lourentzou"
-      ],
-      "link": "http://arxiv.org/abs/2612.31360v1",
-      "published": "2026-12-18",
+      "link": "http://arxiv.org/abs/2612.35528v1",
+      "published": "2026-12-21",
       "categories": [
         "cs.CV",
+        "cs.AI",
         "cs.LG"
       ]
     },
     "analysis": {
-      "key_methods": "Figure 1.",
-      "datasets": "In the previous article, I mentioned the 3D Geometry for Reference-Guided Image Completion.",
-      "future_work": "We've developed a way to do this, as we've developed a new method for 3D geometries with new data."
+      "key_methods": "The paper was supported by the National Science Foundation and the Department of Energy.",
+      "datasets": "There are a few ways to look at the data in the graph as well, but I’m sure the most important is to look at the dataset...",
+      "future_work": "Explore new ways to map a world, and help improve the current map-grounding model."
     }
   },
   {
     "paper": {
-      "title": "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
-      "summary": "Learning humanoid loco-manipulation often relies on task-specific motion references and imitation-based training. Collecting or generating these references is costly, and generalizing to diverse start and goal configurations may require strategies beyond those demonstrated. Initializing reinforcement learning from diverse intermediate task states offers a way to explore alternative strategies in simulation. We hypothesize that when learning contact-rich skills on high-degree-of-freedom robots, the benefit of diverse resets depends on the range of intermediate interactions the robot can sustain as the policy takes control. We propose ResetBot, an agentic approach to learning goal-conditioned whole-body skills without task-specific motion references. At its core, agentic reset synthesis uses",
+      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a correction only when the query shifts substantially, but faces two bottlenecks in large batches of distinct requests: (1) unaligned per-request corrections amplify batch-level correction rates sharply with batch size (13.98% to 83.50% from B=1 to B=32 at 15K in a ShadowKV-based adaptive port, and 15.87% to 88.97% at 60K in FreeKV); and (2) in FreeKV, speculative recall overlap with computation col",
       "authors": [
-        "Yifan Lin",
-        "Bowen Li",
-        "Ziyong Ma",
-        "Patrick Yin",
-        "Wenshan Wang"
+        "Bin Xiao",
+        "Yuanhao Guo",
+        "Li Yuan",
+        "Yonghong Tian",
+        "Weihao Yu"
       ],
-      "link": "http://arxiv.org/abs/2612.31359v1",
-      "published": "2026-12-18",
+      "link": "http://arxiv.org/abs/2612.35527v1",
+      "published": "2026-12-21",
       "categories": [
-        "cs.RO"
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
       ]
     },
     "analysis": {
-      "key_methods": "1.",
-      "datasets": "Habitat:\nHabitat:\nHabitat:\nHabitat:\nHabitat:\nHabitat:\nHabitat:\nHabitat:\nHabitat:\nHabitat:.",
-      "future_work": "Using the genetic material that is used in the M."
+      "key_methods": ".",
+      "datasets": "The most common form of a query for a query is the \"first time\" of an API call, and the \"last time\" is a first time quer...",
+      "future_work": "This paper is supported by the Office of the National Science Foundation and the National Science Foundation."
+    }
+  },
+  {
+    "paper": {
+      "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+      "summary": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video diffusion models, directly applying it to causal world models causes severe visual degradation over long-horizon rollouts. We trace this temporal drift to causal context propagation: key/value (K/V) projections commit each video chunk into the KV cache once, which is then repeatedly queried by subsequent chunks across multiple denoising steps while continuous latent rollouts progressively compound errors forward. Relying on local, chunk-independent reconstruction objectives, standard quantizers ",
+      "authors": [
+        "Yufeng Yuan",
+        "Shuaiting Li",
+        "Jiahao Wang",
+        "Jingye Chen",
+        "Qiuyu Wang"
+      ],
+      "link": "http://arxiv.org/abs/2612.35525v1",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "analysis": {
+      "key_methods": "P.",
+      "datasets": ".",
+      "future_work": "The study of temporal response-aware calibration techniques in the study of temporal response-aware calibration techniqu..."
+    }
+  },
+  {
+    "paper": {
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed. Its Sense layer attaches perception operators to eleven such forms; they verify on the bytes how a file is decoded and read its content from coarse to fine. Its Mind layer solves each question along i",
+      "authors": [
+        "Hao Fei",
+        "Mingyang Hao",
+        "Tianjie Ju",
+        "Bobo Li",
+        "Shengqiong Wu"
+      ],
+      "link": "http://arxiv.org/abs/2612.35524v1",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "analysis": {
+      "key_methods": "This paper has been used to evaluate the feasibility of the ability of multi-agent and non-agent implementations of Omni...",
+      "datasets": "The most common one is if you wanted to do something specific and that has yet to be done.",
+      "future_work": "Using the MCTs to investigate potential human-agent interactions is a potential new approach to understanding the ways i..."
+    }
+  },
+  {
+    "paper": {
+      "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+      "summary": "Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with the higher dimensionality of video representations posing additional challenges. In this paper, we demonstrate that native video representations can serve as effective modeling targets for large-scale, open-domain text-to-video generation. Our approach, WorldFlow, separates world-state modeling from visual rendering: a text-conditioned flow model first generates latent world states directly in native V-JEPA space, and a second-stage flow model then renders these states into high-quality videos in",
+      "authors": [
+        "Tianxing Wu",
+        "Yuanzheng Ci",
+        "Kaixin Ding",
+        "Xin Tao",
+        "Pengfei Wan"
+      ],
+      "link": "http://arxiv.org/abs/2612.35523v1",
+      "published": "2026-12-21",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "analysis": {
+      "key_methods": "The Open-Source Language was extracted from the Open-Source Source (Open source) Language.",
+      "datasets": "The most common data sets are the time frame of the data, which often has a small number of years.",
+      "future_work": "The future of image processing is important for this research, and the results are likely to be in the near future."
     }
   }
 ]
