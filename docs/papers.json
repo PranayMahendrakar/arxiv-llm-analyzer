@@ -1,121 +1,114 @@
 [
   {
     "paper": {
-      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
-      "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down map of the world, conditioned on an expandable memory that spans the explored world. Because the model generates its own map, memory cells can be tied to map locations, so the memory is read and upda",
+      "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
+      "summary": "In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently coupling video, camera, and full-body motion. We present EgoUniVerse, a unified egocentric world model that jointly models video, metric head-camera trajectory, and gravity-aligned full-body motion. A single model handles three tasks: it generates all three signals from only a first frame and a text prompt, recovers camera and body motion from a video alone, and synthesizes video that follows a given camera and body motion. Our key idea is to represent camera and body pose as video-like 2D maps. We introduce a canonical body map that stores the full body, including the parts outside the view, and process the maps with an embodied tower coupled to a pretrained video transfor",
       "authors": [
-        "Alexander Pondaven",
-        "Jenny Seidenschwarz",
-        "Sirish Srinivasan",
-        "Philip Torr",
-        "Jeffrey Hawke"
+        "Kyungwon Cho",
+        "Byungjun Kim",
+        "Shengze Wang",
+        "Taeksoo Kim",
+        "Hyunsoo Cha"
       ],
-      "link": "http://arxiv.org/abs/2612.35528v1",
-      "published": "2026-12-21",
+      "link": "http://arxiv.org/abs/2612.37754v1",
+      "published": "2026-12-22",
       "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.LG"
+        "cs.CV"
       ]
     },
     "analysis": {
-      "key_methods": "The paper was supported by the National Science Foundation and the Department of Energy.",
-      "datasets": "There are a few ways to look at the data in the graph as well, but I’m sure the most important is to look at the dataset...",
-      "future_work": "Explore new ways to map a world, and help improve the current map-grounding model."
+      "key_methods": "The data source is the data source used for the data source.",
+      "datasets": "The following (in the original version) of the IEEE Webcast on Dec.",
+      "future_work": "In the future, we will need to explore the effects of an e-gocentric world model, and what that may mean for humans and ..."
     }
   },
   {
     "paper": {
-      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-      "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a correction only when the query shifts substantially, but faces two bottlenecks in large batches of distinct requests: (1) unaligned per-request corrections amplify batch-level correction rates sharply with batch size (13.98% to 83.50% from B=1 to B=32 at 15K in a ShadowKV-based adaptive port, and 15.87% to 88.97% at 60K in FreeKV); and (2) in FreeKV, speculative recall overlap with computation col",
+      "title": "ConvNets Beat Transformers in Parameter-Matched Looped Vision Models",
+      "summary": "Do looped vision models need self-attention? No. One of the longstanding limitations of convolution is its local receptive field. While global self-attention allows distant parts of an image to interact in a single layer, a conventional ConvNet typically requires many layers to do the same. Looping offers a simple solution. By repeatedly applying the same local filters, the receptive field grows with every pass, with no additional layers or parameters. We introduce Looped ConvNeXt, a ConvNeXt V2 backbone in which we choose, stage by stage, how many distinct blocks to learn and how often to apply them. At comparable parameter counts, Looped ConvNeXt outperforms the strongest ViT we evaluate on ImageNet-1K at every pass count from one to six. At roughly 10 GFLOPs per image, our 12M-parameter",
       "authors": [
-        "Bin Xiao",
-        "Yuanhao Guo",
-        "Li Yuan",
-        "Yonghong Tian",
-        "Weihao Yu"
+        "Chaohao Yang",
+        "Jin Hong Moon",
+        "Anand Bhattad"
       ],
-      "link": "http://arxiv.org/abs/2612.35527v1",
-      "published": "2026-12-21",
+      "link": "http://arxiv.org/abs/2612.37755v1",
+      "published": "2026-12-22",
       "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.LG"
+        "cs.CV"
+      ]
+    },
+    "analysis": {
+      "key_methods": "Strat.",
+      "datasets": ".",
+      "future_work": "This work also provides valuable insights into the effects of model modeling on neural networks and in-memory models, su..."
+    }
+  },
+  {
+    "paper": {
+      "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+      "summary": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production. The harness packages production knowledge as 99 Skills and seven Pipelines over 33 media tools. One protocol serves coding agents, a resumable service, and a Web timeline editor. Two mechanisms carry a creator's decisions from brief to film. Skill-to-Workflow Planning turns the brief into a storyboard for review, an execution contract with frozen prompts, and checks for the output",
+      "authors": [
+        "Minghui Guo",
+        "Linghao Liu",
+        "Meng Luo",
+        "Bobo Li",
+        "Hao Fei"
+      ],
+      "link": "http://arxiv.org/abs/2612.37753v1",
+      "published": "2026-12-22",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    "analysis": {
+      "key_methods": "• To extract the data from an output file containing the video's content, to extract the data from an output file contai...",
+      "datasets": "A recent post by Katerina Sotori – a freelance journalist.",
+      "future_work": "If you have any questions, I'd like to hear from you."
+    }
+  },
+  {
+    "paper": {
+      "title": "Learning to Control Topological Correlations in Superconducting Neural Fields",
+      "summary": "We control vortex pairing in simulated multiterminal Josephson junction arrays while keeping the distribution of global coherence close to a prescribed target. A neural controller inspects each phase configuration before choosing a perturbation. Its task is to set how often every possible pairing of vortices and antivortices requires at least one long link. Near the ordering crossover, the controller can make this event more frequent in fields of lower coherence or reverse the ordering. For both requests at two gate settings, simultaneous error bounds establish an advantage over every field-independent mixture of the same perturbations. An affine softmax controller with the same inputs performs comparably. The policies transfer between gates at the tested array size and crossover scale. Ch",
+      "authors": [
+        "A. Barış Özgüler"
+      ],
+      "link": "http://arxiv.org/abs/2612.37745v1",
+      "published": "2026-12-22",
+      "categories": [
+        "cond-mat.supr-con",
+        "cond-mat.stat-mech",
+        "quant-ph"
       ]
     },
     "analysis": {
       "key_methods": ".",
-      "datasets": "The most common form of a query for a query is the \"first time\" of an API call, and the \"last time\" is a first time quer...",
-      "future_work": "This paper is supported by the Office of the National Science Foundation and the National Science Foundation."
+      "datasets": "To the extent that the current theory is valid, I recommend to consider several things.",
+      "future_work": "Theoretical, Statistical, and Quantitative Methods for the Computational Modeling of Superconducting Neural Fields."
     }
   },
   {
     "paper": {
-      "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
-      "summary": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video diffusion models, directly applying it to causal world models causes severe visual degradation over long-horizon rollouts. We trace this temporal drift to causal context propagation: key/value (K/V) projections commit each video chunk into the KV cache once, which is then repeatedly queried by subsequent chunks across multiple denoising steps while continuous latent rollouts progressively compound errors forward. Relying on local, chunk-independent reconstruction objectives, standard quantizers ",
+      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained MoE into a strictly nested family of intact-expert sub-models across memory budgets. First, recalibrated backward expert ordering removes intact experts across memory boundaries using signed cross-expert interactions, refreshed layer inputs, and ending-position retention to preserve reasoning closure",
       "authors": [
-        "Yufeng Yuan",
-        "Shuaiting Li",
-        "Jiahao Wang",
-        "Jingye Chen",
-        "Qiuyu Wang"
+        "Chongjun Tu",
+        "Wei Cheng",
+        "Peng Ye",
+        "Yicheng Rong",
+        "Gang Yu"
       ],
-      "link": "http://arxiv.org/abs/2612.35525v1",
-      "published": "2026-12-21",
+      "link": "http://arxiv.org/abs/2612.37744v1",
+      "published": "2026-12-22",
       "categories": [
+        "cs.LG",
         "cs.CV"
       ]
     },
     "analysis": {
-      "key_methods": "P.",
-      "datasets": ".",
-      "future_work": "The study of temporal response-aware calibration techniques in the study of temporal response-aware calibration techniqu..."
-    }
-  },
-  {
-    "paper": {
-      "title": "Omni-Agent: Harnessing Agents for Any Modality",
-      "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed. Its Sense layer attaches perception operators to eleven such forms; they verify on the bytes how a file is decoded and read its content from coarse to fine. Its Mind layer solves each question along i",
-      "authors": [
-        "Hao Fei",
-        "Mingyang Hao",
-        "Tianjie Ju",
-        "Bobo Li",
-        "Shengqiong Wu"
-      ],
-      "link": "http://arxiv.org/abs/2612.35524v1",
-      "published": "2026-12-21",
-      "categories": [
-        "cs.CV"
-      ]
-    },
-    "analysis": {
-      "key_methods": "This paper has been used to evaluate the feasibility of the ability of multi-agent and non-agent implementations of Omni...",
-      "datasets": "The most common one is if you wanted to do something specific and that has yet to be done.",
-      "future_work": "Using the MCTs to investigate potential human-agent interactions is a potential new approach to understanding the ways i..."
-    }
-  },
-  {
-    "paper": {
-      "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
-      "summary": "Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with the higher dimensionality of video representations posing additional challenges. In this paper, we demonstrate that native video representations can serve as effective modeling targets for large-scale, open-domain text-to-video generation. Our approach, WorldFlow, separates world-state modeling from visual rendering: a text-conditioned flow model first generates latent world states directly in native V-JEPA space, and a second-stage flow model then renders these states into high-quality videos in",
-      "authors": [
-        "Tianxing Wu",
-        "Yuanzheng Ci",
-        "Kaixin Ding",
-        "Xin Tao",
-        "Pengfei Wan"
-      ],
-      "link": "http://arxiv.org/abs/2612.35523v1",
-      "published": "2026-12-21",
-      "categories": [
-        "cs.CV"
-      ]
-    },
-    "analysis": {
-      "key_methods": "The Open-Source Language was extracted from the Open-Source Source (Open source) Language.",
-      "datasets": "The most common data sets are the time frame of the data, which often has a small number of years.",
-      "future_work": "The future of image processing is important for this research, and the results are likely to be in the near future."
+      "key_methods": ".",
+      "datasets": "It‍s a great idea to compare a model‍s data to a human.",
+      "future_work": "How to Learn Your Own MoE."
     }
   }
 ]
