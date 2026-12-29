@@ -1,115 +1,116 @@
 [
   {
     "paper": {
-      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
-      "summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit scene graphs, so it is not evident when an explicit scene graph is worth building. This survey examines that question for scene graphs extracted at test time to reason or act, and for those used in training. We study scene graphs of images, text, videos, 3D scenes, and 4D sequences, how they represent space and time, and how they support downstream tasks. For each task, we ask whether a scene grap",
+      "title": "Bigger Polygons, Better Holography: Qudit Error-Correcting Codes from Graph States",
+      "summary": "In the AdS/CFT correspondence, an operator at the centre of the bulk can be reconstructed from any connected region covering more than half of the boundary, wherever it lies. Perfect tensor-network models reproduce this only roughly. In the HaPPY code, the required fraction varies from $0.524$ to $0.724$ with the position of the region. Here we construct qudit holographic codes in which this fraction is less dependent on the position. The building blocks are absolutely maximally entangled (AME) graph states of $2m$ qudits of prime dimension $p$, chosen so that the codewords of the associated $[[2m-1,1]]_p$ code are invariant under cyclic permutations, matching the symmetry of the tiling. We derive the necessary and sufficient condition for this symmetry and prove that no such AME graph sta",
       "authors": [
-        "Shengqiong Wu",
-        "Michael Ying Yang",
-        "Long Chen",
-        "Angela Dai",
-        "Ranjay Krishna"
+        "Arjun D. Shettigar",
+        "Sourin Das"
       ],
-      "link": "http://arxiv.org/abs/2612.41457v1",
-      "published": "2026-12-24",
+      "link": "http://arxiv.org/abs/2612.45393v1",
+      "published": "2026-12-28",
+      "categories": [
+        "quant-ph"
+      ]
+    },
+    "analysis": {
+      "key_methods": "Practical Examples:\n1.",
+      "datasets": "I have created a bunch of charts that show the most important graphs on the graph.",
+      "future_work": "We now have a new step of understanding the neural networks and how and why they work."
+    }
+  },
+  {
+    "paper": {
+      "title": "Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation",
+      "summary": "Camera-controlled video generators simulate only what a camera sees. Once objects or ongoing actions leave the view, off-screen dynamics stall, breaking consistency across time and cameras. We trace this failure to state representation: these models passively cache past observations rather than modeling an underlying world, so unseen dynamics cannot progress coherently. We present Evo4D, an agentic framework that represents the world explicitly as an executable 4D scene program in Blender. Given a first frame and a prompt, a coding agent reconstructs the visible 3D scene, extends it into unseen regions, and evolves its dynamics over time through scripted motion and physics simulation. An independent critic agent audits the constructed scene and motion programs against rubrics derived from ",
+      "authors": [
+        "Shangzhe Di",
+        "Zeren Jiang",
+        "Junyu Xie",
+        "Dima Damen",
+        "Andrew Zisserman"
+      ],
+      "link": "http://arxiv.org/abs/2612.45392v1",
+      "published": "2026-12-28",
       "categories": [
         "cs.CV"
       ]
     },
     "analysis": {
-      "key_methods": "1.",
-      "datasets": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions.",
-      "future_work": "\"It is possible to use visual representations to map the world's physical geography, geology and the physical geography ..."
+      "key_methods": "The original version of the game was made in the U.",
+      "datasets": "I‹ve been using the video for a long time now and I‹ve been able to get a lot of people interested in this.",
+      "future_work": "More information:\nhttp://www."
     }
   },
   {
     "paper": {
-      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-      "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive. Uspace thus requires no external geometry module, as the MLLM itself serves as the online 3D reconst",
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, and how to convey these constraints to the video model. Thus, we propose Reelvolve, a framework for recursively self-evolving code-video agents. Reelvolve extends the role of code from expressing creative intent for individual scenes to supporting controlled experiments on video generation and encodi",
       "authors": [
-        "Yiran Guan",
-        "Cheng Wang",
-        "Yuhan Liu",
-        "Pei Fu",
-        "Zhenbo Luo"
+        "Merrick Lei",
+        "Yujia Zhang",
+        "Longbin Ji",
+        "Kaifei Wang",
+        "Xiaodi Li"
       ],
-      "link": "http://arxiv.org/abs/2612.41456v1",
-      "published": "2026-12-24",
+      "link": "http://arxiv.org/abs/2612.45391v1",
+      "published": "2026-12-28",
       "categories": [
-        "cs.CV"
-      ]
-    },
-    "analysis": {
-      "key_methods": "The MLLM was composed of about 15,000 people.",
-      "datasets": "The current version of the DataFrame, which is a bit slower in comparison, is built on the same set of data.",
-      "future_work": "In this paper, we explore the relationship between the use of a spatial resolution system and the use of a spatial resol..."
-    }
-  },
-  {
-    "paper": {
-      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
-      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world editing, enabling persistent modifications to previously generated content during ongoing exploration. Our key insight is to treat the model's context memory as the editing interface. WorldShop projects overlapping memory observations into a unified panorama, applies the requested edit, and synchro",
-      "authors": [
-        "Kiymet Akdemir",
-        "Yusuf Dalva",
-        "Pinar Yanardag"
-      ],
-      "link": "http://arxiv.org/abs/2612.41455v1",
-      "published": "2026-12-24",
-      "categories": [
-        "cs.CV",
         "cs.AI"
       ]
     },
     "analysis": {
-      "key_methods": "The original code for the game was found on Github.",
-      "datasets": "The following is a visualization which can be used to add a few different layers to your project.",
-      "future_work": "We’re not going to go into detail on this, but we’ll be able to share some of the findings as well."
+      "key_methods": "The first step was to start a game with a text message, which was sent to a third party in order to determine whether th...",
+      "datasets": "Rights:\nRights:\nRights:\nRights: http://www.",
+      "future_work": "The research team, led by researchers at the University of Bristol and the University of Reading, will be able to explor..."
     }
   },
   {
     "paper": {
-      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM predicts future frames only during training, so both policies generate actions directly from the current observation at inference. W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, Robo",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together, Act Locally. Our method separates coordination from control through a shared predictive Brain and individual Action Experts. Given all robots' observations and a language instruction, the Brain learns a shared prediction of the collaborative future through alignment with future multi-view 3D feature",
       "authors": [
-        "Ying Wu",
-        "Boxuan Dong",
-        "Heshuai Li",
-        "Xuanchen Liu",
-        "Yuanhao Guo"
+        "Yu-Yang Sheng",
+        "Chang-Hsun Wu",
+        "Kuei-Chun Wang",
+        "Hung-Kai Chung",
+        "Sheng-Yu Huang"
       ],
-      "link": "http://arxiv.org/abs/2612.41454v1",
-      "published": "2026-12-24",
+      "link": "http://arxiv.org/abs/2612.45387v1",
+      "published": "2026-12-28",
       "categories": [
         "cs.RO",
-        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    "analysis": {
+      "key_methods": "The study was conducted at the University of California at San Diego.",
+      "datasets": "I›d like to see if there are any other interesting findings that could be of interest to researchers.",
+      "future_work": "Use this data to shape human brain networks."
+    }
+  },
+  {
+    "paper": {
+      "title": "Beyond Invariance: Learning Typed Multiview Representations",
+      "summary": "Vision foundation models provide powerful representations for a wide range of visual tasks. Recent multiview approaches improve their cross-view consistency by enforcing feature invariance across viewpoints. However, this suppresses view-dependent geometric information. In this work, we propose typed multiview representations that explicitly separate invariant and equivariant features. Building on DINOv3, we learn scalar, vector, and tensor features that transform according to different representations of $\\mathrm{SO}(3)$. Our training combines dense correspondence supervision for invariant features with Procrustes-based rotation supervision for equivariant features. We evaluate on point correspondence, semantic segmentation, surface normal prediction, and principal curvature anisotropy es",
+      "authors": [
+        "Ashley Leung",
+        "Jerred Chen",
+        "Jacob Lin",
+        "Simon Weber",
+        "Ronald Clark"
+      ],
+      "link": "http://arxiv.org/abs/2612.45388v1",
+      "published": "2026-12-28",
+      "categories": [
         "cs.CV"
       ]
     },
     "analysis": {
-      "key_methods": "The researchers analyzed the frequency and duration of the individual tasks in a controlled comparison.",
-      "datasets": "So why do I use these tools? Well, I like to use them to improve my life.",
-      "future_work": "The U."
-    }
-  },
-  {
-    "paper": {
-      "title": "Spherical reduction of five-dimensional torsionless Chern-Simons gravity: eternal and evaporating BTZ black holes",
-      "summary": "We perform a dimensional reduction of five-dimensional $SO(4,2)$ Chern-Simons theory of gravity in the torsionless (Riemannian) sector over the 3-sphere and obtain an effective two-dimensional dilaton gravity theory. We derive the reduced field equations and show that they have two vacuum branches, one containing the static two-dimensional BTZ black hole family and the other admitting nonstatic solutions. We then couple conformal matter and include Polyakov-Liouville one-loop effects, which render the semiclassical dynamics tractable by employing the perturbative treatment in Planck's constant. Within this framework, we construct both an eternal black hole solution and a quantum-corrected model of gravitational collapse leading to an evaporating black hole. We analyze the resulting Hawking",
-      "authors": [
-        "Stefan Đorđ ević"
-      ],
-      "link": "http://arxiv.org/abs/2612.41452v1",
-      "published": "2026-12-24",
-      "categories": [
-        "hep-th",
-        "gr-qc"
-      ]
-    },
-    "analysis": {
-      "key_methods": "Quantum of Gravity\nQuantum of Gravity\nQuantum of Gravity Quantum of Gravity\nQuantum of Gravity\nQuantum of Gravity Quantu...",
-      "datasets": "The simplest method of reducing the amount of matter in the universe to less than 10% of its mass is based on a simple m...",
-      "future_work": "Z-shaped neutrons (CZs) are created as a result of their gravitational force: they are formed with a mass and density of..."
+      "key_methods": "For the purposes of this article, I will use the following techniques to explain the concepts of the two tools to explor...",
+      "datasets": "There are many more questions we have to ask about this paper.",
+      "future_work": "."
     }
   }
 ]
