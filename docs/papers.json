@@ -1,116 +1,114 @@
 [
   {
     "paper": {
-      "title": "Bigger Polygons, Better Holography: Qudit Error-Correcting Codes from Graph States",
-      "summary": "In the AdS/CFT correspondence, an operator at the centre of the bulk can be reconstructed from any connected region covering more than half of the boundary, wherever it lies. Perfect tensor-network models reproduce this only roughly. In the HaPPY code, the required fraction varies from $0.524$ to $0.724$ with the position of the region. Here we construct qudit holographic codes in which this fraction is less dependent on the position. The building blocks are absolutely maximally entangled (AME) graph states of $2m$ qudits of prime dimension $p$, chosen so that the codewords of the associated $[[2m-1,1]]_p$ code are invariant under cyclic permutations, matching the symmetry of the tiling. We derive the necessary and sufficient condition for this symmetry and prove that no such AME graph sta",
+      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+      "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tower constructs an explicit object-level plan of bounding box coordinates and captions to guide visual token generation. Since the generation tower struggles to directly interpret and follow textual coordinates, we introduce two coarse-to-fine designs to faithfully execute this plan",
       "authors": [
-        "Arjun D. Shettigar",
-        "Sourin Das"
+        "Yawen Luo",
+        "Nanxuan Zhao",
+        "Ziwen Chen",
+        "Difan Liu",
+        "Haitian Zheng"
       ],
-      "link": "http://arxiv.org/abs/2612.45393v1",
-      "published": "2026-12-28",
-      "categories": [
-        "quant-ph"
-      ]
-    },
-    "analysis": {
-      "key_methods": "Practical Examples:\n1.",
-      "datasets": "I have created a bunch of charts that show the most important graphs on the graph.",
-      "future_work": "We now have a new step of understanding the neural networks and how and why they work."
-    }
-  },
-  {
-    "paper": {
-      "title": "Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation",
-      "summary": "Camera-controlled video generators simulate only what a camera sees. Once objects or ongoing actions leave the view, off-screen dynamics stall, breaking consistency across time and cameras. We trace this failure to state representation: these models passively cache past observations rather than modeling an underlying world, so unseen dynamics cannot progress coherently. We present Evo4D, an agentic framework that represents the world explicitly as an executable 4D scene program in Blender. Given a first frame and a prompt, a coding agent reconstructs the visible 3D scene, extends it into unseen regions, and evolves its dynamics over time through scripted motion and physics simulation. An independent critic agent audits the constructed scene and motion programs against rubrics derived from ",
-      "authors": [
-        "Shangzhe Di",
-        "Zeren Jiang",
-        "Junyu Xie",
-        "Dima Damen",
-        "Andrew Zisserman"
-      ],
-      "link": "http://arxiv.org/abs/2612.45392v1",
-      "published": "2026-12-28",
+      "link": "http://arxiv.org/abs/2612.47191v1",
+      "published": "2026-12-29",
       "categories": [
         "cs.CV"
       ]
     },
     "analysis": {
-      "key_methods": "The original version of the game was made in the U.",
-      "datasets": "I‹ve been using the video for a long time now and I‹ve been able to get a lot of people interested in this.",
-      "future_work": "More information:\nhttp://www."
+      "key_methods": "Image Generation and Editing in Unified Multimodal Models.",
+      "datasets": "The following table is a reference to the following table:\nThe following table is a reference to the following table:\nTh...",
+      "future_work": "More work is needed to understand the impact of the various types of computer software technologies on the life sciences."
     }
   },
   {
     "paper": {
-      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-      "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, and how to convey these constraints to the video model. Thus, we propose Reelvolve, a framework for recursively self-evolving code-video agents. Reelvolve extends the role of code from expressing creative intent for individual scenes to supporting controlled experiments on video generation and encodi",
+      "title": "Imagine a World with an Evolving Panoramic Memory",
+      "summary": "We present GenFusion360, a method that generates and progressively revises explorable 3D scenes through an evolving panoramic memory. This memory consists of a compact set of panoramas at distinct camera centers, preserving image-space appearance across rounds while providing broad coverage, parallax, and complementary visibility. Given unposed perspective photographs, a feed-forward model reconstructs an initial scene, whose renderings guide a diffusion model to jointly generate the panoramas. As exploration proceeds, the diffusion model jointly revises relevant panoramas and generates additional ones, allowing existing and new content to be coordinated. New input images, whether captured or edited, guide revisions to the relevant scene memory, while the retained memory provides appearanc",
       "authors": [
-        "Merrick Lei",
-        "Yujia Zhang",
-        "Longbin Ji",
-        "Kaifei Wang",
-        "Xiaodi Li"
+        "Sibo Wu",
+        "Binbin Huang",
+        "Shenhan Qian",
+        "Huachen Gao",
+        "Anpei Chen"
       ],
-      "link": "http://arxiv.org/abs/2612.45391v1",
-      "published": "2026-12-28",
+      "link": "http://arxiv.org/abs/2612.47188v1",
+      "published": "2026-12-29",
       "categories": [
+        "cs.CV"
+      ]
+    },
+    "analysis": {
+      "key_methods": "Data gathered from the National Institutes of Health's Brain and Neuroimaging System, the National Institutes of Health'...",
+      "datasets": "Frequency: 10.",
+      "future_work": "Imagine a World where you had to be very creative."
+    }
+  },
+  {
+    "paper": {
+      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive functions best suited to these representations may differ considerably in their structure and inductive biases. We study how to preserve these functions while sharing information across representations. We consider two temporally paired representations of a physical process: high-dimensional perceptual observations and analytic states that capture physical regularities. We learn the perceptual dynamics fr",
+      "authors": [
+        "Yuxuan Wu",
+        "Gus Xia"
+      ],
+      "link": "http://arxiv.org/abs/2612.47187v1",
+      "published": "2026-12-29",
+      "categories": [
+        "cs.LG",
         "cs.AI"
       ]
     },
     "analysis": {
-      "key_methods": "The first step was to start a game with a text message, which was sent to a third party in order to determine whether th...",
-      "datasets": "Rights:\nRights:\nRights:\nRights: http://www.",
-      "future_work": "The research team, led by researchers at the University of Bristol and the University of Reading, will be able to explor..."
+      "key_methods": ".",
+      "datasets": ".",
+      "future_work": "."
     }
   },
   {
     "paper": {
-      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-      "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together, Act Locally. Our method separates coordination from control through a shared predictive Brain and individual Action Experts. Given all robots' observations and a language instruction, the Brain learns a shared prediction of the collaborative future through alignment with future multi-view 3D feature",
+      "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+      "summary": "Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by noisy 3D proximity and suffer from false splits/merges and in-place overwriting, whereas retrieval-based memories lack consistent 3D surface alignment across novel views and accumulate drifted revisit observations that contaminate future rollouts. We present WorldBind, a video world model equipped with a hybrid surfel-anchored memory that couples explicit 3D surfel geometry with historical keyframe textures. Rather than relying on metric 3D alignment, our approach tracks surface correspondences in 2D space, updates 3D surfel geometry only when multi-view rays are consistent, and anchors appearan",
       "authors": [
-        "Yu-Yang Sheng",
-        "Chang-Hsun Wu",
-        "Kuei-Chun Wang",
-        "Hung-Kai Chung",
-        "Sheng-Yu Huang"
+        "Zijie Wu",
+        "Wenbo Hu",
+        "Wangbo Yu",
+        "Kunhao Liu",
+        "Menghan Xia"
       ],
-      "link": "http://arxiv.org/abs/2612.45387v1",
-      "published": "2026-12-28",
-      "categories": [
-        "cs.RO",
-        "cs.CV",
-        "cs.LG"
-      ]
-    },
-    "analysis": {
-      "key_methods": "The study was conducted at the University of California at San Diego.",
-      "datasets": "I›d like to see if there are any other interesting findings that could be of interest to researchers.",
-      "future_work": "Use this data to shape human brain networks."
-    }
-  },
-  {
-    "paper": {
-      "title": "Beyond Invariance: Learning Typed Multiview Representations",
-      "summary": "Vision foundation models provide powerful representations for a wide range of visual tasks. Recent multiview approaches improve their cross-view consistency by enforcing feature invariance across viewpoints. However, this suppresses view-dependent geometric information. In this work, we propose typed multiview representations that explicitly separate invariant and equivariant features. Building on DINOv3, we learn scalar, vector, and tensor features that transform according to different representations of $\\mathrm{SO}(3)$. Our training combines dense correspondence supervision for invariant features with Procrustes-based rotation supervision for equivariant features. We evaluate on point correspondence, semantic segmentation, surface normal prediction, and principal curvature anisotropy es",
-      "authors": [
-        "Ashley Leung",
-        "Jerred Chen",
-        "Jacob Lin",
-        "Simon Weber",
-        "Ronald Clark"
-      ],
-      "link": "http://arxiv.org/abs/2612.45388v1",
-      "published": "2026-12-28",
+      "link": "http://arxiv.org/abs/2612.47186v1",
+      "published": "2026-12-29",
       "categories": [
         "cs.CV"
       ]
     },
     "analysis": {
-      "key_methods": "For the purposes of this article, I will use the following techniques to explain the concepts of the two tools to explor...",
-      "datasets": "There are many more questions we have to ask about this paper.",
-      "future_work": "."
+      "key_methods": "The method was designed to obtain the same information about the language-specific language used by the users of the ori...",
+      "datasets": ".",
+      "future_work": "-A few new examples:\n-A few new examples:\n-A few examples:\n-A few examples:\n-A few examples:\n-A few examples:\n-A few exa..."
+    }
+  },
+  {
+    "paper": {
+      "title": "Higher-Spin Holography from $n$-gon Triangulation",
+      "summary": "In this Letter, we study the momentum-space correlators of the scalar singlet in the three-dimensional free $O(N)$ vector model. We express these correlators as sums of scalar triangles whose coefficients make the cosmological triple cutting rule manifest, rendering the correlators triple-cut constructible. Consistency with single cuts uniquely fixes the higher-spin exchange kernel to be precisely that required by the spin-four Ward identity, thereby providing an on-shell avatar of higher-spin symmetry. For arbitrary $n$, a recursion at fixed cyclic order expands each polygon in cubic trees dual to its triangulations. Summing over orders projects the exchange on every internal edge onto even spins. A single orthogonal Grassmannian integral for each order makes conformal symmetry manifest a",
+      "authors": [
+        "Yu-tin Huang",
+        "Chia-Kai Kuo",
+        "Yohan Liu",
+        "Jiajie Mei"
+      ],
+      "link": "http://arxiv.org/abs/2612.47181v1",
+      "published": "2026-12-29",
+      "categories": [
+        "hep-th"
+      ]
+    },
+    "analysis": {
+      "key_methods": ".",
+      "datasets": "(1) A total of $10.",
+      "future_work": "The new paper, The Science of the Mind , was presented along with the following information:\nThe new paper, The Science ..."
     }
   }
 ]
