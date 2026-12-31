@@ -1,114 +1,112 @@
 [
   {
     "paper": {
-      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
-      "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tower constructs an explicit object-level plan of bounding box coordinates and captions to guide visual token generation. Since the generation tower struggles to directly interpret and follow textual coordinates, we introduce two coarse-to-fine designs to faithfully execute this plan",
+      "title": "Threat Protection Configuration for AI-Assisted Programming",
+      "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term goals, such as learning and software quality, call for more. Other stakeholders, such as instructors, mentors, and team leads, often share these goals but have little direct control over how the AI is used. We investigate how stakeholders can articulate their concerns as threat models and use them to configure AI coding assistants with protections for those longer-term goals. Through a three-stage design process involving a survey, co-design sessions, and expert interviews, we ",
       "authors": [
-        "Yawen Luo",
-        "Nanxuan Zhao",
-        "Ziwen Chen",
-        "Difan Liu",
-        "Haitian Zheng"
+        "Chao Zhang",
+        "Abe Davis"
       ],
-      "link": "http://arxiv.org/abs/2612.47191v1",
-      "published": "2026-12-29",
+      "link": "http://arxiv.org/abs/2612.49152v1",
+      "published": "2026-12-30",
       "categories": [
-        "cs.CV"
+        "cs.HC",
+        "cs.AI",
+        "cs.SE"
       ]
     },
     "analysis": {
-      "key_methods": "Image Generation and Editing in Unified Multimodal Models.",
-      "datasets": "The following table is a reference to the following table:\nThe following table is a reference to the following table:\nTh...",
-      "future_work": "More work is needed to understand the impact of the various types of computer software technologies on the life sciences."
+      "key_methods": "To enable use of this technique, see the following documentation.",
+      "datasets": "So, the first time the user's IP can be passed to the IP address, it should be treated as a protected IP address.",
+      "future_work": "For more information, please visit http://www."
     }
   },
   {
     "paper": {
-      "title": "Imagine a World with an Evolving Panoramic Memory",
-      "summary": "We present GenFusion360, a method that generates and progressively revises explorable 3D scenes through an evolving panoramic memory. This memory consists of a compact set of panoramas at distinct camera centers, preserving image-space appearance across rounds while providing broad coverage, parallax, and complementary visibility. Given unposed perspective photographs, a feed-forward model reconstructs an initial scene, whose renderings guide a diffusion model to jointly generate the panoramas. As exploration proceeds, the diffusion model jointly revises relevant panoramas and generates additional ones, allowing existing and new content to be coordinated. New input images, whether captured or edited, guide revisions to the relevant scene memory, while the retained memory provides appearanc",
+      "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
+      "summary": "We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve spatial locality. Adapted image-based encoders can use these mipmaps to predict 3D bounding boxes directly from the weights of the implicit neural representation. To study this at scale, we fit 12,491 Tri-MipRF models to real-world Objectron scenes. Our best supervised weight-space reader encodes each feature plane with a separate ImageNet-initialized ResNet-50, concatenates the three embeddings with a class \"query\", and predicts the box with a single head. Across three seeds it reaches $0.301\\pm0.002$ mean 3D IoU on 2,514 test scenes, wit",
       "authors": [
-        "Sibo Wu",
-        "Binbin Huang",
-        "Shenhan Qian",
-        "Huachen Gao",
-        "Anpei Chen"
+        "Azeez Abdikarim",
+        "Simon Matern",
+        "Olaf Hellwich"
       ],
-      "link": "http://arxiv.org/abs/2612.47188v1",
-      "published": "2026-12-29",
+      "link": "http://arxiv.org/abs/2612.49149v1",
+      "published": "2026-12-30",
       "categories": [
-        "cs.CV"
+        "cs.CV",
+        "cs.LG"
       ]
     },
     "analysis": {
-      "key_methods": "Data gathered from the National Institutes of Health's Brain and Neuroimaging System, the National Institutes of Health'...",
-      "datasets": "Frequency: 10.",
-      "future_work": "Imagine a World where you had to be very creative."
+      "key_methods": "The data were collected from the current-generation NeRFs, in addition to the previous-generation NeRFs, and were used b...",
+      "datasets": "The basic concepts are:\nThe system is a real-time, distributed object-oriented program, and the code is simple.",
+      "future_work": "More information\nThe R&D team is now working on a 3D model that can be easily simulated in real-world environments."
     }
   },
   {
     "paper": {
-      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
-      "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive functions best suited to these representations may differ considerably in their structure and inductive biases. We study how to preserve these functions while sharing information across representations. We consider two temporally paired representations of a physical process: high-dimensional perceptual observations and analytic states that capture physical regularities. We learn the perceptual dynamics fr",
+      "title": "Steering and certified editing with nearest prototypes",
+      "summary": "Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called prototypes. To edit a fact, we store points for its subject and a vector that brings out the new answer. A vector is added only where a text's representation comes close to a stored point, and it is the vector of the nearest one. Each point's radius is half its distance to the closest reference text whose predictions must not change, so no radius is trained or tuned. One run of the unedited model shows which prompts are reached by an edit. All others are certified: up to rounding, their predictions stay the same, so only the reached ones need a new test. After $2{,}000$ CounterFact edits, Llama-3",
       "authors": [
-        "Yuxuan Wu",
-        "Gus Xia"
+        "Akshay Balsubramani"
       ],
-      "link": "http://arxiv.org/abs/2612.47187v1",
-      "published": "2026-12-29",
+      "link": "http://arxiv.org/abs/2612.49148v1",
+      "published": "2026-12-30",
       "categories": [
         "cs.LG",
-        "cs.AI"
+        "cs.CL"
       ]
     },
     "analysis": {
-      "key_methods": ".",
-      "datasets": ".",
-      "future_work": "."
+      "key_methods": "In this article, we will be trying to introduce a way to do so for our students and their families to learn how to edit,...",
+      "datasets": "http://www.",
+      "future_work": "Implementing a more streamlined method of editing a workflow."
     }
   },
   {
     "paper": {
-      "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
-      "summary": "Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by noisy 3D proximity and suffer from false splits/merges and in-place overwriting, whereas retrieval-based memories lack consistent 3D surface alignment across novel views and accumulate drifted revisit observations that contaminate future rollouts. We present WorldBind, a video world model equipped with a hybrid surfel-anchored memory that couples explicit 3D surfel geometry with historical keyframe textures. Rather than relying on metric 3D alignment, our approach tracks surface correspondences in 2D space, updates 3D surfel geometry only when multi-view rays are consistent, and anchors appearan",
+      "title": "Agentic exploration of topological quantum matter",
+      "summary": "Topological quantum matter exhibits anyons with fractional statistics, which has potential applications in topological quantum computation. The fusion and braiding of these anyons are mathematically described by tensor categories and physically verifiable in microscopic lattice models. However, constructing such categories systematically and identifying microscopic interactions that realize a target topological order remain challenging. Here, we couple large language model agents with rule-based verification and numerical investigation to guide method development and candidate construction. We demonstrate the power of this system via several breakthroughs in topological quantum matter. In category research, we resolve an open categorification problem and derive the associated topological o",
       "authors": [
-        "Zijie Wu",
-        "Wenbo Hu",
-        "Wangbo Yu",
-        "Kunhao Liu",
-        "Menghan Xia"
+        "Qicheng Tang",
+        "Liangdong Hu",
+        "Naixu Guo",
+        "Wei Zhu",
+        "Jiaqi Cai"
       ],
-      "link": "http://arxiv.org/abs/2612.47186v1",
-      "published": "2026-12-29",
+      "link": "http://arxiv.org/abs/2612.49146v1",
+      "published": "2026-12-30",
       "categories": [
-        "cs.CV"
+        "cond-mat.str-el",
+        "math-ph",
+        "quant-ph"
       ]
     },
     "analysis": {
-      "key_methods": "The method was designed to obtain the same information about the language-specific language used by the users of the ori...",
-      "datasets": ".",
-      "future_work": "-A few new examples:\n-A few new examples:\n-A few examples:\n-A few examples:\n-A few examples:\n-A few examples:\n-A few exa..."
+      "key_methods": "- An interactive model of the quantum mechanics of quantum mechanics.",
+      "datasets": "Tikramov:\nTikramov:\nTikramov:\nTikramov:\nTikramov:\nTikramov:\nTikramov:\nTikramov:\nT.",
+      "future_work": "One step forward."
     }
   },
   {
     "paper": {
-      "title": "Higher-Spin Holography from $n$-gon Triangulation",
-      "summary": "In this Letter, we study the momentum-space correlators of the scalar singlet in the three-dimensional free $O(N)$ vector model. We express these correlators as sums of scalar triangles whose coefficients make the cosmological triple cutting rule manifest, rendering the correlators triple-cut constructible. Consistency with single cuts uniquely fixes the higher-spin exchange kernel to be precisely that required by the spin-four Ward identity, thereby providing an on-shell avatar of higher-spin symmetry. For arbitrary $n$, a recursion at fixed cyclic order expands each polygon in cubic trees dual to its triangulations. Summing over orders projects the exchange on every internal edge onto even spins. A single orthogonal Grassmannian integral for each order makes conformal symmetry manifest a",
+      "title": "Loocas: a skillful small looped neural network for global weather forecasting",
+      "summary": "A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of parameters. We ask whether a learned model can also gain depth by reuse. In every forecast step, Loocas passes the state of the atmosphere four times through the same few blocks: two Transformer blocks that connect all places on the globe, and two convolutional blocks that refine the fine detail. It predicts 69 variables on a global 1.4° grid with only 9.9 million parameters. In controlled experiments, training the loop with a fixed number of passes gives 3 to 5% lower errors than drawing the number at random. At e",
       "authors": [
-        "Yu-tin Huang",
-        "Chia-Kai Kuo",
-        "Yohan Liu",
-        "Jiajie Mei"
+        "Zhanxiang Hua",
+        "Chengqian Ma"
       ],
-      "link": "http://arxiv.org/abs/2612.47181v1",
-      "published": "2026-12-29",
+      "link": "http://arxiv.org/abs/2612.49145v1",
+      "published": "2026-12-30",
       "categories": [
-        "hep-th"
+        "physics.ao-ph",
+        "cs.LG"
       ]
     },
     "analysis": {
-      "key_methods": ".",
-      "datasets": "(1) A total of $10.",
-      "future_work": "The new paper, The Science of the Mind , was presented along with the following information:\nThe new paper, The Science ..."
+      "key_methods": "Participants: Volunteers were recruited from a number of online sites, including www.",
+      "datasets": "The dataset used is for the \"local\" weather prediction, and is available for the \"global\" weather prediction dataset.",
+      "future_work": "Innovating deep neural networks for global weather forecasting."
     }
   }
 ]
