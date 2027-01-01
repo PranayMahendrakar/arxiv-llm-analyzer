@@ -1,112 +1,108 @@
 [
   {
     "paper": {
-      "title": "Threat Protection Configuration for AI-Assisted Programming",
-      "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term goals, such as learning and software quality, call for more. Other stakeholders, such as instructors, mentors, and team leads, often share these goals but have little direct control over how the AI is used. We investigate how stakeholders can articulate their concerns as threat models and use them to configure AI coding assistants with protections for those longer-term goals. Through a three-stage design process involving a survey, co-design sessions, and expert interviews, we ",
+      "title": "A generative algorithm for atomically heterogeneous materials",
+      "summary": "Technologies ranging from quantum information processing to thermal insulation rely on functional materials that are heterogeneous at the atomic or nanometric scale. Quantitatively simulating their structures is a long-standing challenge because the timescales accessible to molecular dynamics are orders of magnitude shorter than experimental relaxation times, while generative diffusion models require extensive training and offer limited direct control over synthesis and growth conditions. Here, we introduce a generative algorithm for constructing atomic structures consistent with prescribed targets or experimental constraints. We prove that, at fixed atom number, composition, cell and temperature, the distribution of local atomic environment (LAE) descriptors uniquely determines the equili",
       "authors": [
-        "Chao Zhang",
-        "Abe Davis"
+        "Kamil Iwanowski",
+        "Michele Simoncelli"
       ],
-      "link": "http://arxiv.org/abs/2612.49152v1",
-      "published": "2026-12-30",
+      "link": "http://arxiv.org/abs/2612.51200v1",
+      "published": "2026-12-31",
       "categories": [
-        "cs.HC",
-        "cs.AI",
-        "cs.SE"
+        "cond-mat.mtrl-sci",
+        "cond-mat.dis-nn"
       ]
     },
     "analysis": {
-      "key_methods": "To enable use of this technique, see the following documentation.",
-      "datasets": "So, the first time the user's IP can be passed to the IP address, it should be treated as a protected IP address.",
-      "future_work": "For more information, please visit http://www."
+      "key_methods": "A representative, randomly weighted, randomised model with a randomised model (a randomised model with a randomised mode...",
+      "datasets": "The following is a sample of the paper cited in this paper:\nA generative algorithm for atomically heterogeneous material...",
+      "future_work": "Theoretical information on the properties of a novel, highly experimental superheated molecular material and its propert..."
     }
   },
   {
     "paper": {
-      "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
-      "summary": "We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve spatial locality. Adapted image-based encoders can use these mipmaps to predict 3D bounding boxes directly from the weights of the implicit neural representation. To study this at scale, we fit 12,491 Tri-MipRF models to real-world Objectron scenes. Our best supervised weight-space reader encodes each feature plane with a separate ImageNet-initialized ResNet-50, concatenates the three embeddings with a class \"query\", and predicts the box with a single head. Across three seeds it reaches $0.301\\pm0.002$ mean 3D IoU on 2,514 test scenes, wit",
+      "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+      "summary": "Video world models can turn a single image into a long, camera-controlled exploration, but keeping the generated world consistent as it is extended remains difficult. This requires a memory of what has been generated, yet existing memories either hold no explicit scene or are accumulated from per-frame predictions of limited fidelity, and the errors that enter them early are rarely corrected. A 3D Gaussian scene, in contrast, provides an explicit, dense 3D prior and is differentiably renderable, so revising it can be learned directly from images. Building on this, we present WorldRW, a video world model that uses one consolidated 3D Gaussian scene as its memory and learns to read and write it throughout generation. A feed-forward scene updater writes each generated segment into the scene a",
       "authors": [
-        "Azeez Abdikarim",
-        "Simon Matern",
-        "Olaf Hellwich"
+        "Jiahua Dong",
+        "Shuai Tang",
+        "Yu-Xiong Wang"
       ],
-      "link": "http://arxiv.org/abs/2612.49149v1",
-      "published": "2026-12-30",
+      "link": "http://arxiv.org/abs/2612.51197v1",
+      "published": "2026-12-31",
       "categories": [
-        "cs.CV",
-        "cs.LG"
+        "cs.CV"
       ]
     },
     "analysis": {
-      "key_methods": "The data were collected from the current-generation NeRFs, in addition to the previous-generation NeRFs, and were used b...",
-      "datasets": "The basic concepts are:\nThe system is a real-time, distributed object-oriented program, and the code is simple.",
-      "future_work": "More information\nThe R&D team is now working on a 3D model that can be easily simulated in real-world environments."
+      "key_methods": "We used a linear-gradient-based approach, using a linear-gradient-based approach, and using a linear-gradient-based appr...",
+      "datasets": "Lets summarize 1,000 different areas of interest.",
+      "future_work": "This paper will focus on the concept of the LISP-SNP-SNP-SNP-SNP-SNP-SNP-SNP-SNP-SNP-SNP-SNP-SNP-."
     }
   },
   {
     "paper": {
-      "title": "Steering and certified editing with nearest prototypes",
-      "summary": "Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called prototypes. To edit a fact, we store points for its subject and a vector that brings out the new answer. A vector is added only where a text's representation comes close to a stored point, and it is the vector of the nearest one. Each point's radius is half its distance to the closest reference text whose predictions must not change, so no radius is trained or tuned. One run of the unedited model shows which prompts are reached by an edit. All others are certified: up to rounding, their predictions stay the same, so only the reached ones need a new test. After $2{,}000$ CounterFact edits, Llama-3",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of unified WAMs for self-rewarded video dreaming. Specifically, DreamOne generates imagined future trajecto",
       "authors": [
-        "Akshay Balsubramani"
+        "Junyu Zhang",
+        "Mingtong Zhang",
+        "Runpei Dong",
+        "Xialin He",
+        "Edison Zhu"
       ],
-      "link": "http://arxiv.org/abs/2612.49148v1",
-      "published": "2026-12-30",
+      "link": "http://arxiv.org/abs/2612.51192v1",
+      "published": "2026-12-31",
       "categories": [
-        "cs.LG",
-        "cs.CL"
+        "cs.RO"
       ]
     },
     "analysis": {
-      "key_methods": "In this article, we will be trying to introduce a way to do so for our students and their families to learn how to edit,...",
+      "key_methods": "1.",
       "datasets": "http://www.",
-      "future_work": "Implementing a more streamlined method of editing a workflow."
+      "future_work": "The DreamOne project, started by Paul Gellman, is to create a series of video-only models of the DreamOne, which will be..."
     }
   },
   {
     "paper": {
-      "title": "Agentic exploration of topological quantum matter",
-      "summary": "Topological quantum matter exhibits anyons with fractional statistics, which has potential applications in topological quantum computation. The fusion and braiding of these anyons are mathematically described by tensor categories and physically verifiable in microscopic lattice models. However, constructing such categories systematically and identifying microscopic interactions that realize a target topological order remain challenging. Here, we couple large language model agents with rule-based verification and numerical investigation to guide method development and candidate construction. We demonstrate the power of this system via several breakthroughs in topological quantum matter. In category research, we resolve an open categorification problem and derive the associated topological o",
+      "title": "Multiscale models for polar auxin transport in plants. Part 2. With-the-flux transport",
+      "summary": "Auxin, a hormone that guides plant development, is pumped out of cells by PIN proteins, whose position on the membrane sets the direction of transport and is itself regulated by auxin. This second part of a two-part study considers the with-the-flux hypothesis, where each membrane recruits PIN proportionally to the outgoing auxin flux. Transport then reinforces itself into polarised channels, in which every cell places PIN on the membrane facing the direction of transport and almost none on the opposite membrane. Here, in Part 2, we combine direct lattice analysis with a systematic discrete-to-continuum reduction, complementing our analysis of the up-the-gradient hypothesis in Part 1. With-the-flux feedback creates an auxin threshold that separates weak, diffusive transport below it from s",
       "authors": [
-        "Qicheng Tang",
-        "Liangdong Hu",
-        "Naixu Guo",
-        "Wei Zhu",
-        "Jiaqi Cai"
+        "Alexis Farman",
+        "Adriana T. Dawes",
+        "Benjamin J. Walker"
       ],
-      "link": "http://arxiv.org/abs/2612.49146v1",
-      "published": "2026-12-30",
+      "link": "http://arxiv.org/abs/2612.51191v1",
+      "published": "2026-12-31",
       "categories": [
-        "cond-mat.str-el",
-        "math-ph",
-        "quant-ph"
+        "q-bio.TO",
+        "math.DS"
       ]
     },
     "analysis": {
-      "key_methods": "- An interactive model of the quantum mechanics of quantum mechanics.",
-      "datasets": "Tikramov:\nTikramov:\nTikramov:\nTikramov:\nTikramov:\nTikramov:\nTikramov:\nTikramov:\nT.",
-      "future_work": "One step forward."
+      "key_methods": "In the model model, where the polar auxin transport stops and stops, the polar auxin transport stops and stops.",
+      "datasets": "Tropical auxin transport (Tropical auxin transport)\nTo view the complete dataset, see the dataset.",
+      "future_work": "Theoretical and theoretical application of solar-driven electric vehicles in the space of thousands of years."
     }
   },
   {
     "paper": {
-      "title": "Loocas: a skillful small looped neural network for global weather forecasting",
-      "summary": "A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of parameters. We ask whether a learned model can also gain depth by reuse. In every forecast step, Loocas passes the state of the atmosphere four times through the same few blocks: two Transformer blocks that connect all places on the globe, and two convolutional blocks that refine the fine detail. It predicts 69 variables on a global 1.4° grid with only 9.9 million parameters. In controlled experiments, training the loop with a fixed number of passes gives 3 to 5% lower errors than drawing the number at random. At e",
+      "title": "Deformations of $\\mathcal{N}=2$ JT Gravity: Black Holes, the Index, and Defects",
+      "summary": "We study two-dimensional $\\mathcal{N}=2$ dilaton supergravity with a general superpotential $\\mathcal{W}$, the supersymmetric counterpart of JT gravity with a deformed dilaton potential. The semi-classical disk partition function is the extremum of a simple function of $\\mathcal{W}$, and describes the thermodynamics of a near-BPS black hole. With supersymmetric boundary conditions, the partition function has supersymmetric saddle points at the zeros of $\\mathcal{W}$, generically at non-zero temperature, corresponding to complex solutions that compute the index. An important application is an exponential in $\\mathcal{W}$, which describes a gas of supersymmetric defects known from the matrix model of $\\mathcal{N}=2$ JT gravity, whose disk amplitude we reproduce at first order. Generic (non-s",
       "authors": [
-        "Zhanxiang Hua",
-        "Chengqian Ma"
+        "Matthew Heydeman"
       ],
-      "link": "http://arxiv.org/abs/2612.49145v1",
-      "published": "2026-12-30",
+      "link": "http://arxiv.org/abs/2612.51188v1",
+      "published": "2026-12-31",
       "categories": [
-        "physics.ao-ph",
-        "cs.LG"
+        "hep-th"
       ]
     },
     "analysis": {
-      "key_methods": "Participants: Volunteers were recruited from a number of online sites, including www.",
-      "datasets": "The dataset used is for the \"local\" weather prediction, and is available for the \"global\" weather prediction dataset.",
-      "future_work": "Innovating deep neural networks for global weather forecasting."
+      "key_methods": "1.",
+      "datasets": "The term is used to describe the formation of a black hole, and is used to describe the formation of a black hole.",
+      "future_work": "The authors acknowledge that the paper was conceived by the authors and is not the final product of research."
     }
   }
 ]
